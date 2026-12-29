@@ -227,7 +227,7 @@ img { display: block; max-width: 100%; }
 .cover-spread {
   max-width: var(--max-w);
   margin: 0 auto;
-  padding: clamp(28px, 5vw, 64px) var(--pad-x) clamp(40px, 7vh, 80px);
+  padding: clamp(20px, 3.6vw, 48px) var(--pad-x) clamp(24px, 4.5vh, 52px);
   min-height: calc(100svh - 56px);
   display: grid;
   grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
@@ -377,7 +377,7 @@ img { display: block; max-width: 100%; }
 
 .cover-plate img {
   width: 100%;
-  max-height: 72svh;
+  max-height: 64svh;
   object-fit: contain;
   margin: 0 auto;
   outline: 1px solid var(--img-ring);
@@ -1228,6 +1228,22 @@ img { display: block; max-width: 100%; }
   pointer-events: none;
 }
 
+.guide-dots {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.guide-dot {
+  position: absolute;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  background: var(--guide-stroke);
+  box-shadow: 0 0 0 1.5px var(--guide-shadow);
+}
+
 .loupe-nav {
   position: absolute;
   top: 50%;
@@ -1251,11 +1267,11 @@ img { display: block; max-width: 100%; }
 .loupe-side {
   border-left: 1px solid var(--border);
   background: var(--surface-1);
-  padding: 26px 24px;
+  padding: 20px 22px;
   overflow-y: auto;
   display: flex;
   flex-direction: column;
-  gap: 24px;
+  gap: 16px;
 }
 
 .loupe-plate-label {
@@ -1263,24 +1279,24 @@ img { display: block; max-width: 100%; }
   font-size: 11px;
   color: var(--accent);
   letter-spacing: 0.1em;
-  margin-bottom: 10px;
+  margin-bottom: 6px;
 }
 
 .loupe-title {
-  margin: 0 0 16px;
+  margin: 0 0 12px;
   font-family: var(--font-serif);
-  font-size: 21px;
-  line-height: 1.45;
+  font-size: 19px;
+  line-height: 1.4;
   font-weight: 400;
 }
 
 .loupe-meta {
   display: grid;
-  grid-template-columns: 58px 1fr;
-  row-gap: 9px;
+  grid-template-columns: 52px 1fr;
+  row-gap: 7px;
   column-gap: 10px;
-  font-size: 12.5px;
-  padding: 14px 0;
+  font-size: 12px;
+  padding: 11px 0;
   border-top: 1px solid var(--border-soft);
   border-bottom: 1px solid var(--border-soft);
   margin: 0;
@@ -1293,19 +1309,19 @@ img { display: block; max-width: 100%; }
   justify-content: space-between;
   font-size: 11.5px;
   color: var(--muted);
-  margin-bottom: 10px;
+  margin-bottom: 8px;
 }
 .loupe-sec-hint { color: var(--subtle); }
 
 .loupe-swatches {
   display: grid;
-  gap: 6px;
+  gap: 5px;
 }
 
 .swatch-row {
   width: 100%;
-  height: 36px;
-  padding: 0 12px;
+  height: 31px;
+  padding: 0 10px;
   border: 1px solid var(--border-soft);
   display: flex;
   align-items: center;

@@ -508,45 +508,45 @@
 
   // ---------- Loupe Viewer & Exact Composition Guides ----------
   function guideMarkup(mode) {
-    const s1 = 'stroke="var(--guide-shadow)" stroke-width="0.9" fill="none" vector-effect="non-scaling-stroke"';
-    const s2 = 'stroke="var(--guide-stroke)" stroke-width="0.45" fill="none" vector-effect="non-scaling-stroke"';
-    const dot = (cx, cy) =>
-      `<circle cx="${cx}" cy="${cy}" r="1.4" fill="var(--guide-stroke)" stroke="var(--guide-shadow)" stroke-width="0.5" vector-effect="non-scaling-stroke"/>`;
+    const s1 = 'stroke="var(--guide-shadow)" stroke-width="2.2" fill="none" vector-effect="non-scaling-stroke"';
+    const s2 = 'stroke="var(--guide-stroke)" stroke-width="1" fill="none" vector-effect="non-scaling-stroke"';
 
     let lines = '';
+    let dots = [];
     if (mode === 'thirds') {
       lines = `
-        <line x1="33.33" y1="0" x2="33.33" y2="100" />
-        <line x1="66.67" y1="0" x2="66.67" y2="100" />
-        <line x1="0" y1="33.33" x2="100" y2="33.33" />
-        <line x1="0" y1="66.67" x2="100" y2="66.67" />`;
-      return `<g ${s1}>${lines}</g><g ${s2}>${lines}</g>${dot(33.33, 33.33)}${dot(66.67, 33.33)}${dot(33.33, 66.67)}${dot(66.67, 66.67)}`;
-    }
-    if (mode === 'diagonal') {
+        <line x1="33.33" y1="0" x2="33.33" y2="100" vector-effect="non-scaling-stroke" />
+        <line x1="66.67" y1="0" x2="66.67" y2="100" vector-effect="non-scaling-stroke" />
+        <line x1="0" y1="33.33" x2="100" y2="33.33" vector-effect="non-scaling-stroke" />
+        <line x1="0" y1="66.67" x2="100" y2="66.67" vector-effect="non-scaling-stroke" />`;
+      dots = [[33.33, 33.33], [66.67, 33.33], [33.33, 66.67], [66.67, 66.67]];
+    } else if (mode === 'diagonal') {
       lines = `
-        <line x1="0" y1="0" x2="100" y2="100" />
-        <line x1="100" y1="0" x2="0" y2="100" />`;
-      return `<g ${s1}>${lines}</g><g ${s2}>${lines}</g>${dot(50, 50)}`;
-    }
-    if (mode === 'center') {
+        <line x1="0" y1="0" x2="100" y2="100" vector-effect="non-scaling-stroke" />
+        <line x1="100" y1="0" x2="0" y2="100" vector-effect="non-scaling-stroke" />`;
+      dots = [[50, 50]];
+    } else if (mode === 'center') {
       lines = `
-        <line x1="50" y1="0" x2="50" y2="100" />
-        <line x1="0" y1="50" x2="100" y2="50" />
-        <rect x="6" y="6" width="88" height="88" />`;
-      return `<g ${s1}>${lines}</g><g ${s2}>${lines}</g>${dot(50, 50)}`;
-    }
-    if (mode === 'root2') {
-      // Hambidge Baroque / Dynamic Symmetry diagonal + reciprocal armature
+        <line x1="50" y1="0" x2="50" y2="100" vector-effect="non-scaling-stroke" />
+        <line x1="0" y1="50" x2="100" y2="50" vector-effect="non-scaling-stroke" />
+        <rect x="6" y="6" width="88" height="88" vector-effect="non-scaling-stroke" />`;
+      dots = [[50, 50]];
+    } else if (mode === 'root2') {
       lines = `
-        <line x1="0" y1="0" x2="100" y2="100" />
-        <line x1="100" y1="0" x2="0" y2="100" />
-        <line x1="0" y1="100" x2="50" y2="0" />
-        <line x1="100" y1="100" x2="50" y2="0" />
-        <line x1="0" y1="0" x2="50" y2="100" />
-        <line x1="100" y1="0" x2="50" y2="100" />`;
-      return `<g ${s1}>${lines}</g><g ${s2}>${lines}</g>${dot(33.33, 33.33)}${dot(66.67, 33.33)}${dot(33.33, 66.67)}${dot(66.67, 66.67)}`;
+        <line x1="0" y1="0" x2="100" y2="100" vector-effect="non-scaling-stroke" />
+        <line x1="100" y1="0" x2="0" y2="100" vector-effect="non-scaling-stroke" />
+        <line x1="0" y1="100" x2="50" y2="0" vector-effect="non-scaling-stroke" />
+        <line x1="100" y1="100" x2="50" y2="0" vector-effect="non-scaling-stroke" />
+        <line x1="0" y1="0" x2="50" y2="100" vector-effect="non-scaling-stroke" />
+        <line x1="100" y1="0" x2="50" y2="100" vector-effect="non-scaling-stroke" />`;
+      dots = [[33.33, 33.33], [66.67, 33.33], [33.33, 66.67], [66.67, 66.67]];
+    } else {
+      return { svg: '', dots: '' };
     }
-    return '';
+    return {
+      svg: `<g ${s1}>${lines}</g><g ${s2}>${lines}</g>`,
+      dots: dots.map(([x, y]) => `<span class="guide-dot" style="left:${x}%;top:${y}%"></span>`).join(''),
+    };
   }
 
   function applyGuide(mode) {
@@ -554,7 +554,9 @@
     document.querySelectorAll('.guide-switch button').forEach(btn => {
       btn.classList.toggle('active', btn.getAttribute('data-guide') === mode);
     });
-    document.getElementById('guideSvg').innerHTML = guideMarkup(mode);
+    const out = guideMarkup(mode);
+    document.getElementById('guideSvg').innerHTML = out.svg;
+    document.getElementById('guideDots').innerHTML = out.dots;
   }
 
   function openLoupe(idx) {
