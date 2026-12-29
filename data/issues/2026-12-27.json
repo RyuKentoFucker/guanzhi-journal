@@ -1,0 +1,286 @@
+{
+  "number": 12,
+  "code": "No.012",
+  "date": "2026-12-27",
+  "title": "草木标本",
+  "subtitle": "博物学铜版、根茎与自然的精准",
+  "kicker": "博物插画 · 科学",
+  "essay": "在数码摄影诞生以前，植物学家与画师用最冷静的线条记录叶片脉络、花蕊剖面与果实色泽。它们没有煽情，却因为绝对克制与精准，呈现出惊人的现代装饰感。",
+  "prompt": "注意植物茎干是如何有意在纸面上弯折，顺着纸张长宽比制造出舒展的动势。",
+  "palette": [
+    "#f0ede5",
+    "#9c9f81",
+    "#c5b39f",
+    "#6e4f3c",
+    "#000000"
+  ],
+  "museums": [
+    "CMA",
+    "MET",
+    "V&A"
+  ],
+  "count": 10,
+  "cover": "https://openaccess-cdn.clevelandart.org/1949.412/1949.412_web.jpg",
+  "coverRatio": 0.656,
+  "coverTitle": "(Botanical: Maurándia semperflorens)",
+  "spreads": [
+    {
+      "type": "solo-mat",
+      "count": 1
+    },
+    {
+      "type": "diptych-asym",
+      "count": 2,
+      "flip": false
+    },
+    {
+      "type": "bleed-wide",
+      "count": 1
+    },
+    {
+      "type": "diptych-even",
+      "count": 2
+    },
+    {
+      "type": "offset-quiet",
+      "count": 1,
+      "flip": true
+    },
+    {
+      "type": "triptych",
+      "count": 3
+    }
+  ],
+  "works": [
+    {
+      "id": "cma-127080",
+      "title": "(Botanical: Maurándia semperflorens)",
+      "artist": "Pancrace Bessa",
+      "year": "1836",
+      "medium": "Drawing",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/1949.412",
+      "image": "https://openaccess-cdn.clevelandart.org/1949.412/1949.412_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/1949.412/1949.412_print.jpg",
+      "w": 586,
+      "h": 893,
+      "ratio": 0.656,
+      "palette": [
+        "#f0ede5",
+        "#9c9f81",
+        "#777d5a",
+        "#cfcabb",
+        "#f2efe9"
+      ],
+      "plate": 1
+    },
+    {
+      "id": "cma-123249",
+      "title": "Basket of Peonies",
+      "artist": "Katsushika Hokusai",
+      "year": "1810 or 1814",
+      "medium": "Print",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/1943.5",
+      "image": "https://openaccess-cdn.clevelandart.org/1943.5/1943.5_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/1943.5/1943.5_print.jpg",
+      "w": 900,
+      "h": 674,
+      "ratio": 1.335,
+      "palette": [
+        "#c5b39f",
+        "#6e4f3c",
+        "#9f8972",
+        "#b5a590",
+        "#bcaa94"
+      ],
+      "plate": 2
+    },
+    {
+      "id": "met-264591",
+      "title": "Botanical Garden",
+      "artist": "Unknown",
+      "year": "1860s–70s",
+      "medium": "Photograph",
+      "source": "The Metropolitan Museum of Art",
+      "sourceShort": "MET",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/264591",
+      "image": "https://images.metmuseum.org/CRDImages/ph/web-large/DP72089.jpg",
+      "fullImage": "https://images.metmuseum.org/CRDImages/ph/original/DP72089.jpg",
+      "w": 574,
+      "h": 424,
+      "ratio": 1.354,
+      "palette": [
+        "#d9c4b6",
+        "#7e635b",
+        "#60453d",
+        "#412b25",
+        "#735851"
+      ],
+      "plate": 3
+    },
+    {
+      "id": "va-O1070564",
+      "title": "View in the Botanic Gardens, Regent's Park",
+      "artist": "Callow, William",
+      "year": "1857",
+      "medium": "Watercolour",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O1070564/",
+      "image": "https://framemark.vam.ac.uk/collections/2023NP6024/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2023NP6024/full/!1600,1600/0/default.jpg",
+      "w": 960,
+      "h": 677,
+      "ratio": 1.418,
+      "palette": [
+        "#c8bdad",
+        "#8a8679",
+        "#5b5f57",
+        "#3a4341",
+        "#a09a90"
+      ],
+      "plate": 4
+    },
+    {
+      "id": "va-O594793",
+      "title": "The Black Poplars, Botanical Garden, Bury St. Edmunds",
+      "artist": "Strutt, Jacob George",
+      "year": "c.1850s",
+      "medium": "Lithograph",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O594793/",
+      "image": "https://framemark.vam.ac.uk/collections/2010EG5065/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2010EG5065/full/!1600,1600/0/default.jpg",
+      "w": 679,
+      "h": 960,
+      "ratio": 0.707,
+      "palette": [
+        "#e8e0d9",
+        "#8f8782",
+        "#a79e98",
+        "#bcb4ad",
+        "#6b6661"
+      ],
+      "plate": 5
+    },
+    {
+      "id": "va-O766614",
+      "title": "Creeping Cereus",
+      "artist": "Ehret, Georg Dionysus",
+      "year": "1752",
+      "medium": "Botanical print",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O766614/",
+      "image": "https://framemark.vam.ac.uk/collections/2010EG4639/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2010EG4639/full/!1600,1600/0/default.jpg",
+      "w": 707,
+      "h": 960,
+      "ratio": 0.736,
+      "palette": [
+        "#e4d9c9",
+        "#897e6e",
+        "#b4aea0",
+        "#e6dccd",
+        "#e9e1d1"
+      ],
+      "plate": 6
+    },
+    {
+      "id": "va-O766616",
+      "title": "Papaya",
+      "artist": "Ehret, Georg Dionysus",
+      "year": "1750",
+      "medium": "Botanical print",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O766616/",
+      "image": "https://framemark.vam.ac.uk/collections/2006AN6917/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2006AN6917/full/!1600,1600/0/default.jpg",
+      "w": 640,
+      "h": 960,
+      "ratio": 0.667,
+      "palette": [
+        "#a8abbf",
+        "#000000",
+        "#787557",
+        "#504b3d",
+        "#a6a093"
+      ],
+      "plate": 7
+    },
+    {
+      "id": "va-O766615",
+      "title": "American Turk's-cap Lily",
+      "artist": "Ehret, Georg Dionysus",
+      "year": "1751",
+      "medium": "Botanical print",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O766615/",
+      "image": "https://framemark.vam.ac.uk/collections/2006AN6918/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2006AN6918/full/!1600,1600/0/default.jpg",
+      "w": 640,
+      "h": 960,
+      "ratio": 0.667,
+      "palette": [
+        "#a19d94",
+        "#000000",
+        "#a4a7b6",
+        "#807a64",
+        "#5a4b3c"
+      ],
+      "plate": 8
+    },
+    {
+      "id": "va-O1469108",
+      "title": "Lily House, Botanic Garden",
+      "artist": "Fenton, Roger",
+      "year": "ca. 1858",
+      "medium": "Photograph",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O1469108/",
+      "image": "https://framemark.vam.ac.uk/collections/2025PK5451/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2025PK5451/full/!1600,1600/0/default.jpg",
+      "w": 738,
+      "h": 960,
+      "ratio": 0.769,
+      "palette": [
+        "#eee5de",
+        "#726356",
+        "#51443f",
+        "#9c8c78",
+        "#040404"
+      ],
+      "plate": 9
+    },
+    {
+      "id": "cma-679376",
+      "title": "Vase with Peony",
+      "artist": "佚名",
+      "year": "1700–1750",
+      "medium": "Print",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/2025.126",
+      "image": "https://openaccess-cdn.clevelandart.org/2025.126/2025.126_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/2025.126/2025.126_print.jpg",
+      "w": 658,
+      "h": 900,
+      "ratio": 0.731,
+      "palette": [
+        "#f8f2eb",
+        "#d4b49e",
+        "#be8e7c",
+        "#e1d3c2",
+        "#f5efe8"
+      ],
+      "plate": 10
+    }
+  ]
+}

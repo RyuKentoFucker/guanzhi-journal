@@ -1,0 +1,285 @@
+{
+  "number": 10,
+  "code": "No.010",
+  "date": "2026-12-25",
+  "title": "戏剧与招贴",
+  "subtitle": "黄金时代的曲线、戏院与色彩爆发",
+  "kicker": "历史海报 · 插画",
+  "essay": "在霓虹灯尚未普及的年代，剧院、沙龙与马戏团的石版海报必须隔着半条街抓住行人。这一期汇集十九世纪末到二十世纪初的经典招贴，欣赏平涂色块与大胆轮廓带来的张力。",
+  "prompt": "打开配色条，看看这些看似热闹的复古海报，其实只用了几种油墨套印？",
+  "palette": [
+    "#ffffff",
+    "#ac8b4b",
+    "#bf1a02",
+    "#ceb683",
+    "#605635"
+  ],
+  "museums": [
+    "CMA",
+    "V&A"
+  ],
+  "count": 10,
+  "cover": "https://framemark.vam.ac.uk/collections/2009BY0358/full/!960,960/0/default.jpg",
+  "coverRatio": 0.75,
+  "coverTitle": "Cinderella",
+  "spreads": [
+    {
+      "type": "solo-mat",
+      "count": 1
+    },
+    {
+      "type": "diptych-asym",
+      "count": 2,
+      "flip": false
+    },
+    {
+      "type": "bleed-wide",
+      "count": 1
+    },
+    {
+      "type": "diptych-even",
+      "count": 2
+    },
+    {
+      "type": "offset-quiet",
+      "count": 1,
+      "flip": true
+    },
+    {
+      "type": "triptych",
+      "count": 3
+    }
+  ],
+  "works": [
+    {
+      "id": "va-O169408",
+      "title": "Cinderella",
+      "artist": "Hassall, John (RI, RWA)",
+      "year": "ca. 1890",
+      "medium": "Poster",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O169408/",
+      "image": "https://framemark.vam.ac.uk/collections/2009BY0358/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2009BY0358/full/!1600,1600/0/default.jpg",
+      "w": 720,
+      "h": 960,
+      "ratio": 0.75,
+      "palette": [
+        "#ffffff",
+        "#ac8b4b",
+        "#b59969",
+        "#755340",
+        "#dcd2c1"
+      ],
+      "plate": 1
+    },
+    {
+      "id": "va-O88636",
+      "title": "La Libre Esthétique",
+      "artist": "Rysselberghe, Théo Van",
+      "year": "1897",
+      "medium": "Poster",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O88636/",
+      "image": "https://framemark.vam.ac.uk/collections/2006AF3757/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2006AF3757/full/!1600,1600/0/default.jpg",
+      "w": 697,
+      "h": 960,
+      "ratio": 0.726,
+      "palette": [
+        "#bf1a02",
+        "#ceb683",
+        "#81621d",
+        "#a08444",
+        "#be9858"
+      ],
+      "plate": 2
+    },
+    {
+      "id": "va-O89455",
+      "title": "Le Sillon",
+      "artist": "Toussaint, Fernand",
+      "year": "1895",
+      "medium": "Poster",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O89455/",
+      "image": "https://framemark.vam.ac.uk/collections/2006AV3053/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2006AV3053/full/!1600,1600/0/default.jpg",
+      "w": 640,
+      "h": 960,
+      "ratio": 0.667,
+      "palette": [
+        "#605635",
+        "#322e20",
+        "#13130e",
+        "#6b5e38",
+        "#71633c"
+      ],
+      "plate": 3
+    },
+    {
+      "id": "cma-79235",
+      "title": "Blind Man's Bluff",
+      "artist": "Alexandre Lunois",
+      "year": "1897",
+      "medium": "Print",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/2016.218",
+      "image": "https://openaccess-cdn.clevelandart.org/2016.218/2016.218_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/2016.218/2016.218_print.jpg",
+      "w": 900,
+      "h": 683,
+      "ratio": 1.318,
+      "palette": [
+        "#b3bb8b",
+        "#d9d4c3",
+        "#81805e",
+        "#c5a469",
+        "#d5bf82"
+      ],
+      "plate": 4
+    },
+    {
+      "id": "va-O1167125",
+      "title": "Riff Raff Rules!",
+      "artist": "X3 Posters",
+      "year": "1980",
+      "medium": "Poster",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O1167125/",
+      "image": "https://framemark.vam.ac.uk/collections/2014GY9772/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2014GY9772/full/!1600,1600/0/default.jpg",
+      "w": 683,
+      "h": 960,
+      "ratio": 0.711,
+      "palette": [
+        "#261518",
+        "#72736e",
+        "#a24932",
+        "#ba967c",
+        "#be734a"
+      ],
+      "plate": 5
+    },
+    {
+      "id": "va-O108961",
+      "title": "Eric Burdon and the Animals",
+      "artist": "MacLean, Bonnie",
+      "year": "1967",
+      "medium": "Poster",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O108961/",
+      "image": "https://framemark.vam.ac.uk/collections/2006AY2222/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2006AY2222/full/!1600,1600/0/default.jpg",
+      "w": 651,
+      "h": 960,
+      "ratio": 0.678,
+      "palette": [
+        "#c57c8a",
+        "#632b2f",
+        "#281f28",
+        "#884546",
+        "#9f646f"
+      ],
+      "plate": 6
+    },
+    {
+      "id": "cma-617620",
+      "title": "Sleepless Night",
+      "artist": "Henri de Toulouse-Lautrec",
+      "year": "1893",
+      "medium": "Print",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/2023.145",
+      "image": "https://openaccess-cdn.clevelandart.org/2023.145/2023.145_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/2023.145/2023.145_print.jpg",
+      "w": 695,
+      "h": 900,
+      "ratio": 0.772,
+      "palette": [
+        "#c9bba3",
+        "#322e2d",
+        "#ada28f",
+        "#57524b",
+        "#c2b59d"
+      ],
+      "plate": 7
+    },
+    {
+      "id": "va-O1304524",
+      "title": "Poster advertising <i>Fear No More</i> at the Lyric Theatre Hammersmith, 5th August 1946",
+      "artist": "Claridge, Lewis & Jordan Ltd.",
+      "year": "1946",
+      "medium": "Poster",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O1304524/",
+      "image": "https://framemark.vam.ac.uk/collections/2014HJ2618/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2014HJ2618/full/!1600,1600/0/default.jpg",
+      "w": 639,
+      "h": 960,
+      "ratio": 0.666,
+      "palette": [
+        "#b0a593",
+        "#111010",
+        "#7d786d",
+        "#3d3c39",
+        "#aea191"
+      ],
+      "plate": 8
+    },
+    {
+      "id": "cma-108602",
+      "title": "Perched upon a Bust of Pallas",
+      "artist": "Édouard Manet",
+      "year": "1875",
+      "medium": "Print",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/1926.297",
+      "image": "https://openaccess-cdn.clevelandart.org/1926.297/1926.297_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/1926.297/1926.297_print.jpg",
+      "w": 610,
+      "h": 900,
+      "ratio": 0.678,
+      "palette": [
+        "#e2d8d0",
+        "#7c746d",
+        "#b5aba3",
+        "#988f87",
+        "#56504a"
+      ],
+      "plate": 9
+    },
+    {
+      "id": "va-O1304514",
+      "title": "Lyric Hammersmith poster",
+      "artist": "Claridge, Lewis & Jordan Ltd.",
+      "year": "1950",
+      "medium": "Poster",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O1304514/",
+      "image": "https://framemark.vam.ac.uk/collections/2014HJ2604/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2014HJ2604/full/!1600,1600/0/default.jpg",
+      "w": 636,
+      "h": 960,
+      "ratio": 0.662,
+      "palette": [
+        "#525f6e",
+        "#af9e86",
+        "#0a0a0a",
+        "#837b6f",
+        "#2d3136"
+      ],
+      "plate": 10
+    }
+  ]
+}

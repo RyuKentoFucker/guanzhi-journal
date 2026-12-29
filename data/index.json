@@ -1,0 +1,321 @@
+{
+  "name": "观止",
+  "tagline": "每日审美期刊",
+  "updatedAt": "2026-12-29T11:02:20.053380+09:00",
+  "total": 14,
+  "issues": [
+    {
+      "number": 14,
+      "code": "No.014",
+      "date": "2026-12-29",
+      "title": "墨色与偏角",
+      "subtitle": "当代东方海报与呼吸感的余韵",
+      "kicker": "今日特刊 · 东亚视觉",
+      "count": 11,
+      "palette": [
+        "#aaaaa3",
+        "#666861",
+        "#9c7d57",
+        "#453d39",
+        "#221c19"
+      ],
+      "museums": [
+        "CMA",
+        "V&A"
+      ],
+      "cover": "https://openaccess-cdn.clevelandart.org/1963.262/1963.262_web.jpg",
+      "coverRatio": 0.856
+    },
+    {
+      "number": 13,
+      "code": "No.013",
+      "date": "2026-12-28",
+      "title": "商号与纹章",
+      "subtitle": "老包装、药瓶标签与徽记的克制",
+      "kicker": "品牌识别 · 包装",
+      "count": 10,
+      "palette": [
+        "#777e82",
+        "#b6b5ac",
+        "#f7f8f4",
+        "#12070d",
+        "#ded6cd"
+      ],
+      "museums": [
+        "CMA",
+        "MET",
+        "V&A"
+      ],
+      "cover": "https://framemark.vam.ac.uk/collections/2017JW0411/full/!960,960/0/default.jpg",
+      "coverRatio": 0.749
+    },
+    {
+      "number": 12,
+      "code": "No.012",
+      "date": "2026-12-27",
+      "title": "草木标本",
+      "subtitle": "博物学铜版、根茎与自然的精准",
+      "kicker": "博物插画 · 科学",
+      "count": 10,
+      "palette": [
+        "#f0ede5",
+        "#9c9f81",
+        "#c5b39f",
+        "#6e4f3c",
+        "#000000"
+      ],
+      "museums": [
+        "CMA",
+        "MET",
+        "V&A"
+      ],
+      "cover": "https://openaccess-cdn.clevelandart.org/1949.412/1949.412_web.jpg",
+      "coverRatio": 0.656
+    },
+    {
+      "number": 11,
+      "code": "No.011",
+      "date": "2026-12-26",
+      "title": "剪贴与梦境",
+      "subtitle": "摄影蒙太奇与错位拼贴的机智",
+      "kicker": "先锋实验 · 拼贴",
+      "count": 11,
+      "palette": [
+        "#5b5953",
+        "#96948b",
+        "#8f785e",
+        "#4c3425",
+        "#f4e3d2"
+      ],
+      "museums": [
+        "CMA",
+        "MET",
+        "V&A"
+      ],
+      "cover": "https://openaccess-cdn.clevelandart.org/1987.217/1987.217_web.jpg",
+      "coverRatio": 0.789
+    },
+    {
+      "number": 10,
+      "code": "No.010",
+      "date": "2026-12-25",
+      "title": "戏剧与招贴",
+      "subtitle": "黄金时代的曲线、戏院与色彩爆发",
+      "kicker": "历史海报 · 插画",
+      "count": 10,
+      "palette": [
+        "#ffffff",
+        "#ac8b4b",
+        "#bf1a02",
+        "#ceb683",
+        "#605635"
+      ],
+      "museums": [
+        "CMA",
+        "V&A"
+      ],
+      "cover": "https://framemark.vam.ac.uk/collections/2009BY0358/full/!960,960/0/default.jpg",
+      "coverRatio": 0.75
+    },
+    {
+      "number": 9,
+      "code": "No.009",
+      "date": "2026-12-24",
+      "title": "静物与器形",
+      "subtitle": "陶器轮廓、釉色与安静的日常",
+      "kicker": "器物美学 · 釉色",
+      "count": 10,
+      "palette": [
+        "#534f4f",
+        "#85807f",
+        "#abada7",
+        "#1e1f1f",
+        "#d6d2cc"
+      ],
+      "museums": [
+        "CMA",
+        "MET"
+      ],
+      "cover": "https://images.metmuseum.org/CRDImages/rl/web-large/1738-1.jpg",
+      "coverRatio": 0.75
+    },
+    {
+      "number": 8,
+      "code": "No.008",
+      "date": "2026-12-23",
+      "title": "暗夜铜版",
+      "subtitle": "蚀刻线条里的微光与沉思",
+      "kicker": "古典版画 · 明暗",
+      "count": 11,
+      "palette": [
+        "#b39a57",
+        "#cbbc95",
+        "#f1e9dd",
+        "#6a6761",
+        "#36332f"
+      ],
+      "museums": [
+        "CMA",
+        "V&A"
+      ],
+      "cover": "https://framemark.vam.ac.uk/collections/2013GU6694/full/!960,960/0/default.jpg",
+      "coverRatio": 0.63
+    },
+    {
+      "number": 7,
+      "code": "No.007",
+      "date": "2026-12-22",
+      "title": "铅字与装帧",
+      "subtitle": "口袋书封面、扉页与阅读的触感",
+      "kicker": "书籍设计 · 编排",
+      "count": 10,
+      "palette": [
+        "#481a0a",
+        "#c1c2bc",
+        "#f5f2ee",
+        "#8aaab5",
+        "#0a0a0a"
+      ],
+      "museums": [
+        "CMA",
+        "V&A"
+      ],
+      "cover": "https://framemark.vam.ac.uk/collections/2015HV6247/full/!960,960/0/default.jpg",
+      "coverRatio": 0.692
+    },
+    {
+      "number": 6,
+      "code": "No.006",
+      "date": "2026-12-21",
+      "title": "街角瞬间",
+      "subtitle": "十九与二十世纪街头的人、影子与标牌",
+      "kicker": "纪实摄影 · 光影",
+      "count": 12,
+      "palette": [
+        "#ede8e3",
+        "#c8bd9f",
+        "#7a6d5c",
+        "#5c4f45",
+        "#35322c"
+      ],
+      "museums": [
+        "CMA",
+        "V&A"
+      ],
+      "cover": "https://framemark.vam.ac.uk/collections/2010EJ6071/full/!960,960/0/default.jpg",
+      "coverRatio": 0.75
+    },
+    {
+      "number": 5,
+      "code": "No.005",
+      "date": "2026-12-20",
+      "title": "朱砂与宣纸",
+      "subtitle": "卷轴、屏风与东方留白的偏角",
+      "kicker": "东亚书画 · 构图",
+      "count": 11,
+      "palette": [
+        "#2d4277",
+        "#0e0e0e",
+        "#dbddcf",
+        "#898685",
+        "#5c4831"
+      ],
+      "museums": [
+        "CMA",
+        "V&A"
+      ],
+      "cover": "https://framemark.vam.ac.uk/collections/2006BB6060/full/!960,960/0/default.jpg",
+      "coverRatio": 0.785
+    },
+    {
+      "number": 4,
+      "code": "No.004",
+      "date": "2026-12-19",
+      "title": "石墙与天光",
+      "subtitle": "早期建筑摄影里的几何与时间",
+      "kicker": "摄影构图 · 建筑",
+      "count": 12,
+      "palette": [
+        "#e2d9c9",
+        "#af997b",
+        "#564852",
+        "#c0c0b0",
+        "#342c33"
+      ],
+      "museums": [
+        "CMA",
+        "MET",
+        "V&A"
+      ],
+      "cover": "https://framemark.vam.ac.uk/collections/2016JE7137/full/!960,960/0/default.jpg",
+      "coverRatio": 0.743
+    },
+    {
+      "number": 3,
+      "code": "No.003",
+      "date": "2026-12-18",
+      "title": "黑白字序",
+      "subtitle": "字体作为建筑，版面即舞台",
+      "kicker": "平面海报 · 排版",
+      "count": 11,
+      "palette": [
+        "#534e4d",
+        "#e9e5e2",
+        "#b7bfc1",
+        "#837a6c",
+        "#b4a995"
+      ],
+      "museums": [
+        "CMA",
+        "V&A"
+      ],
+      "cover": "https://framemark.vam.ac.uk/collections/2010EB0013/full/!960,960/0/default.jpg",
+      "coverRatio": 0.75
+    },
+    {
+      "number": 2,
+      "code": "No.002",
+      "date": "2026-12-17",
+      "title": "江户浮世与蓝",
+      "subtitle": "普鲁士蓝、斜雨与木刻的层次",
+      "kicker": "东亚版画 · 色彩",
+      "count": 10,
+      "palette": [
+        "#b17a61",
+        "#736965",
+        "#c7bca3",
+        "#60848f",
+        "#2f3546"
+      ],
+      "museums": [
+        "CMA",
+        "MET",
+        "V&A"
+      ],
+      "cover": "https://openaccess-cdn.clevelandart.org/1930.205/1930.205_web.jpg",
+      "coverRatio": 0.669
+    },
+    {
+      "number": 1,
+      "code": "No.001",
+      "date": "2026-12-16",
+      "title": "纸上几何",
+      "subtitle": "秩序、比例与构成主义的静默张力",
+      "kicker": "抽象构成 · 版画",
+      "count": 12,
+      "palette": [
+        "#272c39",
+        "#916b35",
+        "#000000",
+        "#d9d9d8",
+        "#897b72"
+      ],
+      "museums": [
+        "CMA",
+        "V&A"
+      ],
+      "cover": "https://framemark.vam.ac.uk/collections/2006AT3451/full/!960,960/0/default.jpg",
+      "coverRatio": 0.759
+    }
+  ]
+}

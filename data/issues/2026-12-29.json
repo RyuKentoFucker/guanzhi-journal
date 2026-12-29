@@ -1,0 +1,313 @@
+{
+  "number": 14,
+  "code": "No.014",
+  "date": "2026-12-29",
+  "title": "墨色与偏角",
+  "subtitle": "当代东方海报与呼吸感的余韵",
+  "kicker": "今日特刊 · 东亚视觉",
+  "essay": "这是「观止」第 014 期，也是今日刊。我们把日本现代平面海报与水墨留白并置在一起：相隔百年的纸面，共享着同一种克制——绝不说满，只在最恰当的位置落下一笔。",
+  "prompt": "翻完这一期，选出你最喜欢的 1 张打开「三分线」观察：画面重心是否故意躲开了正中央？",
+  "palette": [
+    "#aaaaa3",
+    "#666861",
+    "#9c7d57",
+    "#453d39",
+    "#221c19"
+  ],
+  "museums": [
+    "CMA",
+    "V&A"
+  ],
+  "count": 11,
+  "cover": "https://openaccess-cdn.clevelandart.org/1963.262/1963.262_web.jpg",
+  "coverRatio": 0.856,
+  "coverTitle": "Landscape",
+  "spreads": [
+    {
+      "type": "solo-mat",
+      "count": 1
+    },
+    {
+      "type": "diptych-asym",
+      "count": 2,
+      "flip": false
+    },
+    {
+      "type": "bleed-wide",
+      "count": 1
+    },
+    {
+      "type": "triptych",
+      "count": 3
+    },
+    {
+      "type": "diptych-asym",
+      "count": 2,
+      "flip": true
+    },
+    {
+      "type": "offset-quiet",
+      "count": 1,
+      "flip": false
+    },
+    {
+      "type": "solo-mat",
+      "count": 1
+    }
+  ],
+  "works": [
+    {
+      "id": "cma-139454",
+      "title": "Landscape",
+      "artist": "Sōami",
+      "year": "early 1500s",
+      "medium": "Painting",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/1963.262",
+      "image": "https://openaccess-cdn.clevelandart.org/1963.262/1963.262_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/1963.262/1963.262_print.jpg",
+      "w": 764,
+      "h": 893,
+      "ratio": 0.856,
+      "palette": [
+        "#aaaaa3",
+        "#666861",
+        "#8c8d87",
+        "#494b47",
+        "#999a94"
+      ],
+      "plate": 1
+    },
+    {
+      "id": "cma-148854",
+      "title": "Landscape of the Four Seasons",
+      "artist": "Yi Sumun",
+      "year": "late 1400s",
+      "medium": "Painting",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/1976.92.1",
+      "image": "https://openaccess-cdn.clevelandart.org/1976.92.1/1976.92.1_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/1976.92.1/1976.92.1_print.jpg",
+      "w": 1263,
+      "h": 372,
+      "ratio": 3.395,
+      "palette": [
+        "#9c7d57",
+        "#7a6346",
+        "#5a4d3a",
+        "#302c25",
+        "#6d5b42"
+      ],
+      "plate": 2
+    },
+    {
+      "id": "va-O1439779",
+      "title": "Day of Solidarity with the Japanese People (August 6th)",
+      "artist": "Menendez, Guillermo",
+      "year": "1969",
+      "medium": "Poster",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O1439779/",
+      "image": "https://framemark.vam.ac.uk/collections/2022NF9015/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2022NF9015/full/!1600,1600/0/default.jpg",
+      "w": 603,
+      "h": 960,
+      "ratio": 0.628,
+      "palette": [
+        "#816e51",
+        "#453d39",
+        "#c6b79c",
+        "#110f0d",
+        "#4b423d"
+      ],
+      "plate": 3
+    },
+    {
+      "id": "va-O71348",
+      "title": "Eitai Bridge in the Evening Rain",
+      "artist": "Seizaburo, Ibaya",
+      "year": "ca. 1830-1835",
+      "medium": "Woodblock print",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O71348/",
+      "image": "https://framemark.vam.ac.uk/collections/2013GG5021/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2013GG5021/full/!1600,1600/0/default.jpg",
+      "w": 960,
+      "h": 726,
+      "ratio": 1.322,
+      "palette": [
+        "#221c19",
+        "#9d927e",
+        "#59605e",
+        "#827868",
+        "#463c34"
+      ],
+      "plate": 4
+    },
+    {
+      "id": "va-O70913",
+      "title": "Raskolnikoff in Dialogue with the Judge",
+      "artist": "Hamerschlag, Margarete Berger",
+      "year": "1919",
+      "medium": "Woodcut",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O70913/",
+      "image": "https://framemark.vam.ac.uk/collections/2006AM1933/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2006AM1933/full/!1600,1600/0/default.jpg",
+      "w": 791,
+      "h": 960,
+      "ratio": 0.824,
+      "palette": [
+        "#e38992",
+        "#fdfcea",
+        "#412c29",
+        "#69403c",
+        "#181618"
+      ],
+      "plate": 5
+    },
+    {
+      "id": "cma-153339",
+      "title": "Winter Landscape",
+      "artist": "Yeoseol",
+      "year": "1500s",
+      "medium": "Painting",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/1986.45",
+      "image": "https://openaccess-cdn.clevelandart.org/1986.45/1986.45_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/1986.45/1986.45_print.jpg",
+      "w": 513,
+      "h": 893,
+      "ratio": 0.574,
+      "palette": [
+        "#715b40",
+        "#514334",
+        "#987c55",
+        "#574937",
+        "#5f4e3a"
+      ],
+      "plate": 6
+    },
+    {
+      "id": "va-O692955",
+      "title": "Word Image Word Image Word Image",
+      "artist": "Tadanori Yokoo",
+      "year": "ca.1968",
+      "medium": "Poster",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O692955/",
+      "image": "https://framemark.vam.ac.uk/collections/2019MJ6330/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2019MJ6330/full/!1600,1600/0/default.jpg",
+      "w": 389,
+      "h": 960,
+      "ratio": 0.405,
+      "palette": [
+        "#fb4859",
+        "#3c3a3a",
+        "#6099b2",
+        "#d7c6ae",
+        "#bb6785"
+      ],
+      "plate": 7
+    },
+    {
+      "id": "va-O186116",
+      "title": "The Toilette of Salome I",
+      "artist": "Beardsley, Aubrey Vincent",
+      "year": "1894",
+      "medium": "Print",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O186116/",
+      "image": "https://framemark.vam.ac.uk/collections/2023NN7185/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2023NN7185/full/!1600,1600/0/default.jpg",
+      "w": 766,
+      "h": 960,
+      "ratio": 0.798,
+      "palette": [
+        "#e8deca",
+        "#bbb3a4",
+        "#ede5d3",
+        "#ebe0cc",
+        "#ece4d2"
+      ],
+      "plate": 8
+    },
+    {
+      "id": "va-O1439772",
+      "title": "Day of World Solidarity with the struggle of the Japanese people (August 6th)",
+      "artist": "Unknown",
+      "year": "1970s",
+      "medium": "Poster",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O1439772/",
+      "image": "https://framemark.vam.ac.uk/collections/2022NF9013/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2022NF9013/full/!1600,1600/0/default.jpg",
+      "w": 596,
+      "h": 960,
+      "ratio": 0.621,
+      "palette": [
+        "#7d5d54",
+        "#a95650",
+        "#181312",
+        "#69524c",
+        "#8a514c"
+      ],
+      "plate": 9
+    },
+    {
+      "id": "va-O1241805",
+      "title": "Mademoiselle Ravi sash",
+      "artist": "Mamechiyo",
+      "year": "2011",
+      "medium": "Obi",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O1241805/",
+      "image": "https://framemark.vam.ac.uk/collections/2012FH2412/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2012FH2412/full/!1600,1600/0/default.jpg",
+      "w": 717,
+      "h": 960,
+      "ratio": 0.747,
+      "palette": [
+        "#e0a596",
+        "#f8eee5",
+        "#666b69",
+        "#94796d",
+        "#212427"
+      ],
+      "plate": 10
+    },
+    {
+      "id": "cma-101860",
+      "title": "Morning Glory (from the series The Tale of Genji in Elegant Modern Dress)",
+      "artist": "Chōbunsai Eishi",
+      "year": "c. 1790",
+      "medium": "Print",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/1920.522",
+      "image": "https://openaccess-cdn.clevelandart.org/1920.522/1920.522_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/1920.522/1920.522_print.jpg",
+      "w": 600,
+      "h": 900,
+      "ratio": 0.667,
+      "palette": [
+        "#a49583",
+        "#60564c",
+        "#756c5e",
+        "#c3b6a6",
+        "#423d35"
+      ],
+      "plate": 11
+    }
+  ]
+}

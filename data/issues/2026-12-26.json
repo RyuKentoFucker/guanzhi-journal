@@ -1,0 +1,314 @@
+{
+  "number": 11,
+  "code": "No.011",
+  "date": "2026-12-26",
+  "title": "剪贴与梦境",
+  "subtitle": "摄影蒙太奇与错位拼贴的机智",
+  "kicker": "先锋实验 · 拼贴",
+  "essay": "当两张毫不相干的影像被剪刀重新缝合，比例骤然失真，日常也就生出了幽默、警惕与诗意。本期选入达达、超现实与摄影蒙太奇馆藏，享受这种不受常规束缚的视觉跳接。",
+  "prompt": "今晚放松分析，只记下最让你忍不住停下来多看两秒的那一张，问自己：是错位感，还是色温反差？",
+  "palette": [
+    "#5b5953",
+    "#96948b",
+    "#8f785e",
+    "#4c3425",
+    "#f4e3d2"
+  ],
+  "museums": [
+    "CMA",
+    "MET",
+    "V&A"
+  ],
+  "count": 11,
+  "cover": "https://openaccess-cdn.clevelandart.org/1987.217/1987.217_web.jpg",
+  "coverRatio": 0.789,
+  "coverTitle": "Interlude",
+  "spreads": [
+    {
+      "type": "solo-mat",
+      "count": 1
+    },
+    {
+      "type": "diptych-asym",
+      "count": 2,
+      "flip": false
+    },
+    {
+      "type": "bleed-wide",
+      "count": 1
+    },
+    {
+      "type": "triptych",
+      "count": 3
+    },
+    {
+      "type": "diptych-asym",
+      "count": 2,
+      "flip": true
+    },
+    {
+      "type": "offset-quiet",
+      "count": 1,
+      "flip": false
+    },
+    {
+      "type": "solo-mat",
+      "count": 1
+    }
+  ],
+  "works": [
+    {
+      "id": "cma-153705",
+      "title": "Interlude",
+      "artist": "Pierre Dubreuil",
+      "year": "1932",
+      "medium": "Photograph",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/1987.217",
+      "image": "https://openaccess-cdn.clevelandart.org/1987.217/1987.217_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/1987.217/1987.217_print.jpg",
+      "w": 705,
+      "h": 893,
+      "ratio": 0.789,
+      "palette": [
+        "#5b5953",
+        "#96948b",
+        "#aba79f",
+        "#343332",
+        "#7f7d74"
+      ],
+      "plate": 1
+    },
+    {
+      "id": "cma-161049",
+      "title": "View of Venice: The Dome of Santa Maria della Salute Seen from the Rear of the Da Mula Pal",
+      "artist": "Frank Dillon",
+      "year": "1853",
+      "medium": "Drawing",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/1999.273",
+      "image": "https://openaccess-cdn.clevelandart.org/1999.273/1999.273_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/1999.273/1999.273_print.jpg",
+      "w": 900,
+      "h": 649,
+      "ratio": 1.387,
+      "palette": [
+        "#8f785e",
+        "#4c3425",
+        "#6c4f37",
+        "#a28d73",
+        "#554333"
+      ],
+      "plate": 2
+    },
+    {
+      "id": "cma-159216",
+      "title": "Merz 3 Portfolio: Plate 1",
+      "artist": "Kurt Schwitters",
+      "year": "1923",
+      "medium": "Print",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/1995.4",
+      "image": "https://openaccess-cdn.clevelandart.org/1995.4/1995.4_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/1995.4/1995.4_print.jpg",
+      "w": 737,
+      "h": 900,
+      "ratio": 0.819,
+      "palette": [
+        "#f4e3d2",
+        "#9f968a",
+        "#332e2a",
+        "#615a53",
+        "#d8c8b8"
+      ],
+      "plate": 3
+    },
+    {
+      "id": "met-305832",
+      "title": "Napoli Tarantella",
+      "artist": "Giorgio Sommer",
+      "year": "ca. 1870",
+      "medium": "Photomontage",
+      "source": "The Metropolitan Museum of Art",
+      "sourceShort": "MET",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/305832",
+      "image": "https://images.metmuseum.org/CRDImages/ph/web-large/DP312921.jpg",
+      "fullImage": "https://images.metmuseum.org/CRDImages/ph/original/DP312921.jpg",
+      "w": 600,
+      "h": 446,
+      "ratio": 1.345,
+      "palette": [
+        "#ddd3bf",
+        "#4f413b",
+        "#372a26",
+        "#b7ad9d",
+        "#7f746b"
+      ],
+      "plate": 4
+    },
+    {
+      "id": "va-O1135356",
+      "title": "Image of photomontage illustration from 'Aveux non Avenus' [Disavowed Confessions]",
+      "artist": "Cahun, Claude",
+      "year": "1930",
+      "medium": "Photograph",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O1135356/",
+      "image": "https://framemark.vam.ac.uk/collections/2024NW5074/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2024NW5074/full/!1600,1600/0/default.jpg",
+      "w": 752,
+      "h": 960,
+      "ratio": 0.783,
+      "palette": [
+        "#f4eae7",
+        "#4e4946",
+        "#827975",
+        "#dfd6d2",
+        "#f4ebe8"
+      ],
+      "plate": 5
+    },
+    {
+      "id": "cma-147431",
+      "title": "Two Arabs, for \"The Revolt of Cairo\"",
+      "artist": "Anne-Louis Girodet de Roucy-Trioson",
+      "year": "c. 1810",
+      "medium": "Drawing",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/1973.172",
+      "image": "https://openaccess-cdn.clevelandart.org/1973.172/1973.172_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/1973.172/1973.172_print.jpg",
+      "w": 808,
+      "h": 893,
+      "ratio": 0.905,
+      "palette": [
+        "#af8961",
+        "#725e48",
+        "#907354",
+        "#54493a",
+        "#b48e66"
+      ],
+      "plate": 6
+    },
+    {
+      "id": "va-O1069130",
+      "title": "Parcel Post",
+      "artist": "Eileen Agar",
+      "year": "1942",
+      "medium": "Collage",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O1069130/",
+      "image": "https://framemark.vam.ac.uk/collections/2025PE2630/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2025PE2630/full/!1600,1600/0/default.jpg",
+      "w": 780,
+      "h": 960,
+      "ratio": 0.812,
+      "palette": [
+        "#a68b74",
+        "#807464",
+        "#6d5e4e",
+        "#110f0c",
+        "#b9ad9a"
+      ],
+      "plate": 7
+    },
+    {
+      "id": "va-O1068524",
+      "title": "Snowflake",
+      "artist": "Hall, Colin",
+      "year": "1981",
+      "medium": "Collage",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O1068524/",
+      "image": "https://framemark.vam.ac.uk/collections/2011FC3273/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2011FC3273/full/!1600,1600/0/default.jpg",
+      "w": 720,
+      "h": 960,
+      "ratio": 0.75,
+      "palette": [
+        "#eeede6",
+        "#3e3f3d",
+        "#646969",
+        "#aaa999",
+        "#494c4a"
+      ],
+      "plate": 8
+    },
+    {
+      "id": "cma-384219",
+      "title": "Western Gateway (Gopuram) of the Minakshi Sundareshvara Temple, Madurai",
+      "artist": "Captain Linnaeus Tripe",
+      "year": "1858",
+      "medium": "Photograph",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/2020.208",
+      "image": "https://openaccess-cdn.clevelandart.org/2020.208/2020.208_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/2020.208/2020.208_print.jpg",
+      "w": 713,
+      "h": 900,
+      "ratio": 0.792,
+      "palette": [
+        "#d8d0bb",
+        "#635556",
+        "#453c3e",
+        "#887974",
+        "#b8a99b"
+      ],
+      "plate": 9
+    },
+    {
+      "id": "va-O222813",
+      "title": "Moravia",
+      "artist": "Grete Wootton",
+      "year": "1996",
+      "medium": "Collage",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O222813/",
+      "image": "https://framemark.vam.ac.uk/collections/2024NW3071/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2024NW3071/full/!1600,1600/0/default.jpg",
+      "w": 941,
+      "h": 960,
+      "ratio": 0.98,
+      "palette": [
+        "#0a0a0a",
+        "#4f3735",
+        "#6079a3",
+        "#6e6162",
+        "#94938c"
+      ],
+      "plate": 10
+    },
+    {
+      "id": "va-O1135351",
+      "title": "Image of photomontage illustration from 'Aveux non Avenus' [Disavowed Confessions]",
+      "artist": "Cahun, Claude",
+      "year": "1930",
+      "medium": "Photograph",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O1135351/",
+      "image": "https://framemark.vam.ac.uk/collections/2024NW5070/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2024NW5070/full/!1600,1600/0/default.jpg",
+      "w": 753,
+      "h": 960,
+      "ratio": 0.784,
+      "palette": [
+        "#f7eee9",
+        "#474241",
+        "#867d78",
+        "#5e5653",
+        "#c9c0b7"
+      ],
+      "plate": 11
+    }
+  ]
+}

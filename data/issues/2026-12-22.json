@@ -1,0 +1,285 @@
+{
+  "number": 7,
+  "code": "No.007",
+  "date": "2026-12-22",
+  "title": "铅字与装帧",
+  "subtitle": "口袋书封面、扉页与阅读的触感",
+  "kicker": "书籍设计 · 编排",
+  "essay": "一本好书在翻开之前，封面就已经用比例、纸色与留白定了调。本期收录经典平装书封、早年扉页与排版样张，细看那些几乎不用装饰、仅凭居中与字距就能穿越数十年的设计。",
+  "prompt": "注意封面上「书名」「作者名」与「空白边距」谁先进入视线，它们之间有没有多余的边框？",
+  "palette": [
+    "#481a0a",
+    "#c1c2bc",
+    "#f5f2ee",
+    "#8aaab5",
+    "#0a0a0a"
+  ],
+  "museums": [
+    "CMA",
+    "V&A"
+  ],
+  "count": 10,
+  "cover": "https://framemark.vam.ac.uk/collections/2015HV6247/full/!960,960/0/default.jpg",
+  "coverRatio": 0.692,
+  "coverTitle": "The jungle book",
+  "spreads": [
+    {
+      "type": "solo-mat",
+      "count": 1
+    },
+    {
+      "type": "diptych-asym",
+      "count": 2,
+      "flip": false
+    },
+    {
+      "type": "bleed-wide",
+      "count": 1
+    },
+    {
+      "type": "diptych-even",
+      "count": 2
+    },
+    {
+      "type": "offset-quiet",
+      "count": 1,
+      "flip": true
+    },
+    {
+      "type": "triptych",
+      "count": 3
+    }
+  ],
+  "works": [
+    {
+      "id": "va-O1318749",
+      "title": "The jungle book",
+      "artist": "佚名",
+      "year": "1894",
+      "medium": "Book",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O1318749/",
+      "image": "https://framemark.vam.ac.uk/collections/2015HV6247/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2015HV6247/full/!1600,1600/0/default.jpg",
+      "w": 664,
+      "h": 960,
+      "ratio": 0.692,
+      "palette": [
+        "#481a0a",
+        "#c1c2bc",
+        "#5b5936",
+        "#f9faf4",
+        "#898c78"
+      ],
+      "plate": 1
+    },
+    {
+      "id": "va-O1037237",
+      "title": "Edward Hopper- The Penguin Modern Painters",
+      "artist": "Kitaj, R.B.",
+      "year": "1969",
+      "medium": "Print",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O1037237/",
+      "image": "https://framemark.vam.ac.uk/collections/2009BX4250/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2009BX4250/full/!1600,1600/0/default.jpg",
+      "w": 960,
+      "h": 714,
+      "ratio": 1.345,
+      "palette": [
+        "#f5f2ee",
+        "#8aaab5",
+        "#0f0f12",
+        "#b7c6c9",
+        "#607078"
+      ],
+      "plate": 2
+    },
+    {
+      "id": "va-O1681617",
+      "title": "'The Demoniacs' by John Dickson Carr",
+      "artist": "Richard Hollis",
+      "year": "1962",
+      "medium": "Book cover",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O1681617/",
+      "image": "https://framemark.vam.ac.uk/collections/2024NW5339/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2024NW5339/full/!1600,1600/0/default.jpg",
+      "w": 960,
+      "h": 766,
+      "ratio": 1.253,
+      "palette": [
+        "#0a0a0a",
+        "#77b161",
+        "#354c2e",
+        "#6fa45b",
+        "#7bb564"
+      ],
+      "plate": 3
+    },
+    {
+      "id": "cma-145571",
+      "title": "The Seven Deadly Sins: Title Page",
+      "artist": "James Ensor",
+      "year": "1902–1904",
+      "medium": "Print",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/1971.108.1",
+      "image": "https://openaccess-cdn.clevelandart.org/1971.108.1/1971.108.1_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/1971.108.1/1971.108.1_print.jpg",
+      "w": 1263,
+      "h": 866,
+      "ratio": 1.458,
+      "palette": [
+        "#d2cbb8",
+        "#6e685b",
+        "#a69d8a",
+        "#504d43",
+        "#8b8373"
+      ],
+      "plate": 4
+    },
+    {
+      "id": "va-O1592256",
+      "title": "Life in an English Village",
+      "artist": "Edward Bawden",
+      "year": "1949",
+      "medium": "Book",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O1592256/",
+      "image": "https://framemark.vam.ac.uk/collections/2021MW6005/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2021MW6005/full/!1600,1600/0/default.jpg",
+      "w": 960,
+      "h": 609,
+      "ratio": 1.576,
+      "palette": [
+        "#efe8d6",
+        "#8f856f",
+        "#c2bfad",
+        "#a39f8a",
+        "#35322a"
+      ],
+      "plate": 5
+    },
+    {
+      "id": "va-O284095",
+      "title": "Encore!",
+      "artist": "Winfield Design Associates",
+      "year": "1975-1980",
+      "medium": "Sample book",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O284095/",
+      "image": "https://framemark.vam.ac.uk/collections/2019MA8674/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2019MA8674/full/!1600,1600/0/default.jpg",
+      "w": 960,
+      "h": 640,
+      "ratio": 1.5,
+      "palette": [
+        "#d05540",
+        "#978c91",
+        "#b09ea3",
+        "#934133",
+        "#a27875"
+      ],
+      "plate": 6
+    },
+    {
+      "id": "va-O1410629",
+      "title": "Popular art in Britain / by Noel Carrington ; illustrated by Clarke Hutton",
+      "artist": "Penguin Random House UK - Penguin Books Limited",
+      "year": "1945",
+      "medium": "Book",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O1410629/",
+      "image": "https://framemark.vam.ac.uk/collections/2017KC8028/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2017KC8028/full/!1600,1600/0/default.jpg",
+      "w": 720,
+      "h": 960,
+      "ratio": 0.75,
+      "palette": [
+        "#bfc1b8",
+        "#0a0a09",
+        "#8b8070",
+        "#9fa18d",
+        "#5a3e4c"
+      ],
+      "plate": 7
+    },
+    {
+      "id": "va-O120881",
+      "title": "A Garden Scene",
+      "artist": "Bell, Vanessa",
+      "year": "1925",
+      "medium": "Oil painting",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O120881/",
+      "image": "https://framemark.vam.ac.uk/collections/2007BP0843/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2007BP0843/full/!1600,1600/0/default.jpg",
+      "w": 728,
+      "h": 960,
+      "ratio": 0.758,
+      "palette": [
+        "#ffffff",
+        "#6b5034",
+        "#4f3826",
+        "#9c8462",
+        "#54452d"
+      ],
+      "plate": 8
+    },
+    {
+      "id": "va-O636255",
+      "title": "Title-page to The Thames Set",
+      "artist": "Ellis and Green",
+      "year": "1871",
+      "medium": "Print",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O636255/",
+      "image": "https://framemark.vam.ac.uk/collections/2006BC4600/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2006BC4600/full/!1600,1600/0/default.jpg",
+      "w": 603,
+      "h": 960,
+      "ratio": 0.628,
+      "palette": [
+        "#eee7d6",
+        "#cac1b0",
+        "#e4dcca",
+        "#e9e2d0",
+        "#ece4d3"
+      ],
+      "plate": 9
+    },
+    {
+      "id": "cma-170713",
+      "title": "Barnaby Rudge Helping Lead the Gordon Riots",
+      "artist": "Charles Green",
+      "year": "1884",
+      "medium": "Drawing",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/2013.238",
+      "image": "https://openaccess-cdn.clevelandart.org/2013.238/2013.238_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/2013.238/2013.238_print.jpg",
+      "w": 626,
+      "h": 900,
+      "ratio": 0.696,
+      "palette": [
+        "#cbc3b0",
+        "#6b634f",
+        "#dfdace",
+        "#b1af9f",
+        "#474134"
+      ],
+      "plate": 10
+    }
+  ]
+}

@@ -1,0 +1,336 @@
+{
+  "number": 1,
+  "code": "No.001",
+  "date": "2026-12-16",
+  "title": "纸上几何",
+  "subtitle": "秩序、比例与构成主义的静默张力",
+  "kicker": "抽象构成 · 版画",
+  "essay": "当画面褪去具象故事，只留下圆、方、斜线与色块，眼睛反而更容易感知重力与平衡。这一期收集了十二件早年现代主义与抽象构成作品，试着感受它们如何用极少的形状支撑起整张纸面的呼吸。",
+  "prompt": "遮住标题，用手指标出每张画面里「最重」的那个几何块，看看周围留白是如何托住它的。",
+  "palette": [
+    "#272c39",
+    "#916b35",
+    "#000000",
+    "#d9d9d8",
+    "#897b72"
+  ],
+  "museums": [
+    "CMA",
+    "V&A"
+  ],
+  "count": 12,
+  "cover": "https://framemark.vam.ac.uk/collections/2006AT3451/full/!960,960/0/default.jpg",
+  "coverRatio": 0.759,
+  "coverTitle": "Bauhaus",
+  "spreads": [
+    {
+      "type": "solo-mat",
+      "count": 1
+    },
+    {
+      "type": "diptych-asym",
+      "count": 2,
+      "flip": false
+    },
+    {
+      "type": "bleed-wide",
+      "count": 1
+    },
+    {
+      "type": "triptych",
+      "count": 3
+    },
+    {
+      "type": "offset-quiet",
+      "count": 1,
+      "flip": true
+    },
+    {
+      "type": "diptych-asym",
+      "count": 2,
+      "flip": true
+    },
+    {
+      "type": "diptych-even",
+      "count": 2
+    }
+  ],
+  "works": [
+    {
+      "id": "va-O225157",
+      "title": "Bauhaus",
+      "artist": "Susan Collier",
+      "year": "1972",
+      "medium": "Furnishing fabric",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O225157/",
+      "image": "https://framemark.vam.ac.uk/collections/2006AT3451/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2006AT3451/full/!1600,1600/0/default.jpg",
+      "w": 729,
+      "h": 960,
+      "ratio": 0.759,
+      "palette": [
+        "#272c39",
+        "#916b35",
+        "#a98b51",
+        "#624b37",
+        "#c6ac5a"
+      ],
+      "plate": 1
+    },
+    {
+      "id": "va-O178805",
+      "title": "Design for a wall hanging",
+      "artist": "Stölzl, Gunta",
+      "year": "1927",
+      "medium": "Textile design",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O178805/",
+      "image": "https://framemark.vam.ac.uk/collections/2006AP5899/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2006AP5899/full/!1600,1600/0/default.jpg",
+      "w": 960,
+      "h": 640,
+      "ratio": 1.5,
+      "palette": [
+        "#1a1f21",
+        "#000000",
+        "#505353",
+        "#7d7f84",
+        "#403f40"
+      ],
+      "plate": 2
+    },
+    {
+      "id": "va-O1274450",
+      "title": "any which way ('speak modernity')",
+      "artist": "Stockham , Jo",
+      "year": "2013",
+      "medium": "Print",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O1274450/",
+      "image": "https://framemark.vam.ac.uk/collections/2014HA4712/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2014HA4712/full/!1600,1600/0/default.jpg",
+      "w": 960,
+      "h": 720,
+      "ratio": 1.333,
+      "palette": [
+        "#d9d9d8",
+        "#0a0a0a",
+        "#c7c4c3",
+        "#555554",
+        "#d7d6d4"
+      ],
+      "plate": 3
+    },
+    {
+      "id": "va-O178808",
+      "title": "Design for a wall hanging",
+      "artist": "Stölzl, Gunta",
+      "year": "c.1926",
+      "medium": "Textile design",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O178808/",
+      "image": "https://framemark.vam.ac.uk/collections/2006AP5892/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2006AP5892/full/!1600,1600/0/default.jpg",
+      "w": 960,
+      "h": 520,
+      "ratio": 1.846,
+      "palette": [
+        "#d0cbc0",
+        "#897b72",
+        "#685048",
+        "#93a3ab",
+        "#c8c3b8"
+      ],
+      "plate": 4
+    },
+    {
+      "id": "cma-159227",
+      "title": "Bowl with Procession and Houses",
+      "artist": "佚名",
+      "year": "1250–1550",
+      "medium": "Ceramic",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/1995.43",
+      "image": "https://openaccess-cdn.clevelandart.org/1995.43/1995.43_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/1995.43/1995.43_print.jpg",
+      "w": 1263,
+      "h": 872,
+      "ratio": 1.448,
+      "palette": [
+        "#2b2e2b",
+        "#7b7369",
+        "#7d5a45",
+        "#4f514c",
+        "#978c7d"
+      ],
+      "plate": 5
+    },
+    {
+      "id": "cma-154674",
+      "title": "View of the Small Grotto toward the Deer Pond, Bois de Boulogne",
+      "artist": "Charles Marville",
+      "year": "1858",
+      "medium": "Photograph",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/1989.27",
+      "image": "https://openaccess-cdn.clevelandart.org/1989.27/1989.27_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/1989.27/1989.27_print.jpg",
+      "w": 1263,
+      "h": 861,
+      "ratio": 1.467,
+      "palette": [
+        "#38342e",
+        "#878173",
+        "#706a5e",
+        "#504a43",
+        "#bab7a4"
+      ],
+      "plate": 6
+    },
+    {
+      "id": "va-O1224818",
+      "title": "Spirit",
+      "artist": "Beggars Group - Beggars Banquet Records",
+      "year": "1982",
+      "medium": "Record",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O1224818/",
+      "image": "https://framemark.vam.ac.uk/collections/2011EY6712/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2011EY6712/full/!1600,1600/0/default.jpg",
+      "w": 720,
+      "h": 960,
+      "ratio": 0.75,
+      "palette": [
+        "#d1cabd",
+        "#f0f0f3",
+        "#777570",
+        "#d6cfc2",
+        "#f4f4f6"
+      ],
+      "plate": 7
+    },
+    {
+      "id": "va-O112007",
+      "title": "Variations on a Geometric Theme",
+      "artist": "Paolozzi, Eduardo (Sir)",
+      "year": "ca. 1972",
+      "medium": "Plate",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O112007/",
+      "image": "https://framemark.vam.ac.uk/collections/2009CA0735/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2009CA0735/full/!1600,1600/0/default.jpg",
+      "w": 960,
+      "h": 960,
+      "ratio": 1.0,
+      "palette": [
+        "#070707",
+        "#c1ab77",
+        "#d5c79f",
+        "#2d271d",
+        "#090708"
+      ],
+      "plate": 8
+    },
+    {
+      "id": "cma-668222",
+      "title": "St. Francis",
+      "artist": "Claude Mellan",
+      "year": "1638",
+      "medium": "Print",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/2023.159",
+      "image": "https://openaccess-cdn.clevelandart.org/2023.159/2023.159_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/2023.159/2023.159_print.jpg",
+      "w": 607,
+      "h": 900,
+      "ratio": 0.674,
+      "palette": [
+        "#c5bdac",
+        "#5a554f",
+        "#7b756b",
+        "#aba395",
+        "#656059"
+      ],
+      "plate": 9
+    },
+    {
+      "id": "va-O113442",
+      "title": "Bauhaus Verlag Bauhaus Bücher",
+      "artist": "Moholy-Nagy, László",
+      "year": "ca. 1924",
+      "medium": "Brochure",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O113442/",
+      "image": "https://framemark.vam.ac.uk/collections/2006AB5929/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2006AB5929/full/!1600,1600/0/default.jpg",
+      "w": 724,
+      "h": 960,
+      "ratio": 0.754,
+      "palette": [
+        "#000000",
+        "#f9f2e5",
+        "#c79484",
+        "#854237",
+        "#f6efe2"
+      ],
+      "plate": 10
+    },
+    {
+      "id": "va-O112006",
+      "title": "Variations on a Geometric Theme",
+      "artist": "Paolozzi, Eduardo (Sir)",
+      "year": "ca. 1972",
+      "medium": "Plate",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O112006/",
+      "image": "https://framemark.vam.ac.uk/collections/2009CA0474/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2009CA0474/full/!1600,1600/0/default.jpg",
+      "w": 960,
+      "h": 960,
+      "ratio": 1.0,
+      "palette": [
+        "#050505",
+        "#993b35",
+        "#ce6021",
+        "#cf9548",
+        "#461a20"
+      ],
+      "plate": 11
+    },
+    {
+      "id": "va-O112003",
+      "title": "Variations on a Geometric Theme",
+      "artist": "Paolozzi, Eduardo (Sir)",
+      "year": "1971",
+      "medium": "Plate",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O112003/",
+      "image": "https://framemark.vam.ac.uk/collections/2009CA0430/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2009CA0430/full/!1600,1600/0/default.jpg",
+      "w": 960,
+      "h": 960,
+      "ratio": 1.0,
+      "palette": [
+        "#090909",
+        "#3d2524",
+        "#93251d",
+        "#cd9852",
+        "#85442e"
+      ],
+      "plate": 12
+    }
+  ]
+}

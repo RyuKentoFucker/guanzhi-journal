@@ -1,0 +1,74 @@
+name: Daily Issue & Deploy Pages
+
+on:
+  schedule:
+    # 00:05 UTC = 09:05 JST (Asia/Tokyo) every day — zero secrets required!
+    - cron: '5 0 * * *'
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  curate:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Pillow
+        run: pip install --quiet Pillow
+
+      - name: Curate today's new issue (Asia/Tokyo)
+        run: python3 -u scripts/curate_issues.py --daily
+
+      - name: Commit new issue if added
+        run: |
+          if [ -n "$(git status --porcelain data/)" ]; then
+            git config user.name "guanzhi-curator[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/
+            git commit -m "chore: append daily issue ($(TZ=Asia/Tokyo date +%Y-%m-%d))"
+            git push
+          else
+            echo "Today's issue already exists; skipping commit."
+          fi
+
+  deploy:
+    needs: curate
+    if: always() && (needs.curate.result == 'success' || needs.curate.result == 'skipped')
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout latest main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload static site artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: '.'
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

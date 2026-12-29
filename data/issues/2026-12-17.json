@@ -1,0 +1,286 @@
+{
+  "number": 2,
+  "code": "No.002",
+  "date": "2026-12-17",
+  "title": "江户浮世与蓝",
+  "subtitle": "普鲁士蓝、斜雨与木刻的层次",
+  "kicker": "东亚版画 · 色彩",
+  "essay": "江户后期，普鲁士蓝（ベロ藍）传入日本，让木版画的天空、海面与夜幕骤然有了深邃的明暗。本期精选歌川广重、葛饰北斋等经典木刻，留心观察他们如何在两三种颜色里套印出空气感。",
+  "prompt": "观察每一幅作品里蓝色与暖色（赭石、纸黄或微红）的面积比——真正高级的蓝，往往只配极少一抹暖意。",
+  "palette": [
+    "#b17a61",
+    "#736965",
+    "#c7bca3",
+    "#60848f",
+    "#2f3546"
+  ],
+  "museums": [
+    "CMA",
+    "MET",
+    "V&A"
+  ],
+  "count": 10,
+  "cover": "https://openaccess-cdn.clevelandart.org/1930.205/1930.205_web.jpg",
+  "coverRatio": 0.669,
+  "coverTitle": "Ichikawa Ebizō IV (Danjurō) as Takemura Sadanoshin in The Loving Wife's Parti-Colored Rein",
+  "spreads": [
+    {
+      "type": "solo-mat",
+      "count": 1
+    },
+    {
+      "type": "diptych-asym",
+      "count": 2,
+      "flip": false
+    },
+    {
+      "type": "bleed-wide",
+      "count": 1
+    },
+    {
+      "type": "diptych-even",
+      "count": 2
+    },
+    {
+      "type": "offset-quiet",
+      "count": 1,
+      "flip": true
+    },
+    {
+      "type": "triptych",
+      "count": 3
+    }
+  ],
+  "works": [
+    {
+      "id": "cma-111675",
+      "title": "Ichikawa Ebizō IV (Danjurō) as Takemura Sadanoshin in The Loving Wife's Parti-Colored Rein",
+      "artist": "Tōshūsai Sharaku",
+      "year": "1794",
+      "medium": "Print",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/1930.205",
+      "image": "https://openaccess-cdn.clevelandart.org/1930.205/1930.205_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/1930.205/1930.205_print.jpg",
+      "w": 602,
+      "h": 900,
+      "ratio": 0.669,
+      "palette": [
+        "#b17a61",
+        "#736965",
+        "#c6b7a5",
+        "#4e4745",
+        "#b7a690"
+      ],
+      "plate": 1
+    },
+    {
+      "id": "va-O92901",
+      "title": "Irises",
+      "artist": "Hiroshige, Utagawa",
+      "year": "ca. 1840-1842",
+      "medium": "Woodblock print",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O92901/",
+      "image": "https://framemark.vam.ac.uk/collections/2013GG4267/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2013GG4267/full/!1600,1600/0/default.jpg",
+      "w": 960,
+      "h": 723,
+      "ratio": 1.328,
+      "palette": [
+        "#c7bca3",
+        "#646c69",
+        "#7f8b85",
+        "#d5d1bb",
+        "#a8a694"
+      ],
+      "plate": 2
+    },
+    {
+      "id": "va-O87545",
+      "title": "The Moon Reflected on the Water by the Pier of a Bridge",
+      "artist": "Hiroshige, Utagawa",
+      "year": "ca. 1845-1850",
+      "medium": "Woodblock print",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O87545/",
+      "image": "https://framemark.vam.ac.uk/collections/2013GG4537/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2013GG4537/full/!1600,1600/0/default.jpg",
+      "w": 960,
+      "h": 744,
+      "ratio": 1.29,
+      "palette": [
+        "#b5af99",
+        "#60848f",
+        "#836d57",
+        "#644a3e",
+        "#9a9274"
+      ],
+      "plate": 3
+    },
+    {
+      "id": "va-O407314",
+      "title": "Under the Wave off Kanagawa (Kanagawa-oki nami-ura)",
+      "artist": "Katsushika Hokusai",
+      "year": "ca. 1830-31",
+      "medium": "Woodblock print",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O407314/",
+      "image": "https://framemark.vam.ac.uk/collections/2013GG5307/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2013GG5307/full/!1600,1600/0/default.jpg",
+      "w": 960,
+      "h": 632,
+      "ratio": 1.519,
+      "palette": [
+        "#b6aa9d",
+        "#2f3546",
+        "#748c99",
+        "#cbc8b8",
+        "#505866"
+      ],
+      "plate": 4
+    },
+    {
+      "id": "va-O76265",
+      "title": "The Twenty-sixth Night at Takanawa",
+      "artist": "Hiroshige, Utagawa",
+      "year": "ca. 1840-1842",
+      "medium": "Woodblock print",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O76265/",
+      "image": "https://framemark.vam.ac.uk/collections/2013GG4143/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2013GG4143/full/!1600,1600/0/default.jpg",
+      "w": 960,
+      "h": 744,
+      "ratio": 1.29,
+      "palette": [
+        "#577b66",
+        "#ccc3a1",
+        "#55403c",
+        "#2e313a",
+        "#8b7f67"
+      ],
+      "plate": 5
+    },
+    {
+      "id": "va-O33454",
+      "title": "Cherry Trees on Mount Goten",
+      "artist": "Hiroshige, Utagawa",
+      "year": "1856",
+      "medium": "Woodblock print",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O33454/",
+      "image": "https://framemark.vam.ac.uk/collections/2013GG4380/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2013GG4380/full/!1600,1600/0/default.jpg",
+      "w": 960,
+      "h": 724,
+      "ratio": 1.326,
+      "palette": [
+        "#d7d0b4",
+        "#555349",
+        "#363c46",
+        "#8d9382",
+        "#636e5d"
+      ],
+      "plate": 6
+    },
+    {
+      "id": "va-O86113",
+      "title": "The Tale of the Soga Brothers",
+      "artist": "Hiroshige, Utagawa",
+      "year": "1843-1847",
+      "medium": "Woodblock print",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O86113/",
+      "image": "https://framemark.vam.ac.uk/collections/2013GG4411/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2013GG4411/full/!1600,1600/0/default.jpg",
+      "w": 960,
+      "h": 755,
+      "ratio": 1.272,
+      "palette": [
+        "#c0b99e",
+        "#57666b",
+        "#8c5546",
+        "#414040",
+        "#928d7b"
+      ],
+      "plate": 7
+    },
+    {
+      "id": "met-55433",
+      "title": "Sudden Shower over Shin-Ōhashi Bridge and Atake (Ōhashi Atake no yūdachi), from the series",
+      "artist": "Utagawa Hiroshige",
+      "year": "1857",
+      "medium": "Print",
+      "source": "The Metropolitan Museum of Art",
+      "sourceShort": "MET",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/55433",
+      "image": "https://images.metmuseum.org/CRDImages/as/web-large/DP130156.jpg",
+      "fullImage": "https://images.metmuseum.org/CRDImages/as/original/DP130156.jpg",
+      "w": 429,
+      "h": 625,
+      "ratio": 0.686,
+      "palette": [
+        "#94a99c",
+        "#828b87",
+        "#edcfa9",
+        "#4c4f54",
+        "#fbe7ca"
+      ],
+      "plate": 8
+    },
+    {
+      "id": "cma-120225",
+      "title": "Fireworks at Ryōgoku, from the series One Hundred Views of Famous Places in Edo",
+      "artist": "Utagawa Hiroshige",
+      "year": "1858",
+      "medium": "Print",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/1940.986",
+      "image": "https://openaccess-cdn.clevelandart.org/1940.986/1940.986_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/1940.986/1940.986_print.jpg",
+      "w": 594,
+      "h": 900,
+      "ratio": 0.66,
+      "palette": [
+        "#6f7f7e",
+        "#2b393b",
+        "#5b5751",
+        "#919e99",
+        "#253134"
+      ],
+      "plate": 9
+    },
+    {
+      "id": "cma-103244",
+      "title": "Sudden Shower over Shin-Ōhashi Bridge and Atake, from One Hundred Famous Views of Edo",
+      "artist": "Utagawa Hiroshige",
+      "year": "1857",
+      "medium": "Print",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/1921.318",
+      "image": "https://openaccess-cdn.clevelandart.org/1921.318/1921.318_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/1921.318/1921.318_print.jpg",
+      "w": 605,
+      "h": 900,
+      "ratio": 0.672,
+      "palette": [
+        "#8c9591",
+        "#adaa9a",
+        "#6d5e56",
+        "#757b79",
+        "#d7cdbf"
+      ],
+      "plate": 10
+    }
+  ]
+}

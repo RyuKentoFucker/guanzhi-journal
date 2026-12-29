@@ -1,0 +1,313 @@
+{
+  "number": 5,
+  "code": "No.005",
+  "date": "2026-12-20",
+  "title": "朱砂与宣纸",
+  "subtitle": "卷轴、屏风与东方留白的偏角",
+  "kicker": "东亚书画 · 构图",
+  "essay": "东方绘画很少急着填满画幅。一座山角、一枝斜梅或一方细小朱印，便足以把大片素纸唤醒成雾气、湖面或时间。本期从三馆馆藏中挑选东亚书画与器物纹样，重温「计白当黑」的轻盈。",
+  "prompt": "数一数画面真正着墨的面积大概占几成？空出来的那部分，在你眼里变成了什么？",
+  "palette": [
+    "#2d4277",
+    "#0e0e0e",
+    "#dbddcf",
+    "#898685",
+    "#5c4831"
+  ],
+  "museums": [
+    "CMA",
+    "V&A"
+  ],
+  "count": 11,
+  "cover": "https://framemark.vam.ac.uk/collections/2006BB6060/full/!960,960/0/default.jpg",
+  "coverRatio": 0.785,
+  "coverTitle": "Dish",
+  "spreads": [
+    {
+      "type": "solo-mat",
+      "count": 1
+    },
+    {
+      "type": "diptych-asym",
+      "count": 2,
+      "flip": false
+    },
+    {
+      "type": "bleed-wide",
+      "count": 1
+    },
+    {
+      "type": "triptych",
+      "count": 3
+    },
+    {
+      "type": "diptych-asym",
+      "count": 2,
+      "flip": true
+    },
+    {
+      "type": "offset-quiet",
+      "count": 1,
+      "flip": false
+    },
+    {
+      "type": "solo-mat",
+      "count": 1
+    }
+  ],
+  "works": [
+    {
+      "id": "va-O80747",
+      "title": "Dish",
+      "artist": "Unknown",
+      "year": "1500-1550",
+      "medium": "Dish",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O80747/",
+      "image": "https://framemark.vam.ac.uk/collections/2006BB6060/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2006BB6060/full/!1600,1600/0/default.jpg",
+      "w": 754,
+      "h": 960,
+      "ratio": 0.785,
+      "palette": [
+        "#2d4277",
+        "#0e0e0e",
+        "#637193",
+        "#9ea3b0",
+        "#0d0e10"
+      ],
+      "plate": 1
+    },
+    {
+      "id": "cma-172784",
+      "title": "White Flower",
+      "artist": "Georgia O'Keeffe",
+      "year": "1929",
+      "medium": "Painting",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/1930.2162",
+      "image": "https://openaccess-cdn.clevelandart.org/1930.2162/1930.2162_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/1930.2162/1930.2162_print.jpg",
+      "w": 750,
+      "h": 625,
+      "ratio": 1.2,
+      "palette": [
+        "#dbddcf",
+        "#c1c8b7",
+        "#a0af95",
+        "#d4d6c5",
+        "#dedfd4"
+      ],
+      "plate": 2
+    },
+    {
+      "id": "cma-151989",
+      "title": "Ten Bamboo Studio Painting and Calligraphy Handbook (Shizhuzhai shuhua pu): Rocks",
+      "artist": "Hu Zhengyan",
+      "year": "1633",
+      "medium": "Print",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/1984.45.2.16",
+      "image": "https://openaccess-cdn.clevelandart.org/1984.45.2.16/1984.45.2.16_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/1984.45.2.16/1984.45.2.16_print.jpg",
+      "w": 615,
+      "h": 900,
+      "ratio": 0.683,
+      "palette": [
+        "#898685",
+        "#776e61",
+        "#80776a",
+        "#797367",
+        "#908983"
+      ],
+      "plate": 3
+    },
+    {
+      "id": "cma-160459",
+      "title": "Painting of One Hundred Themes (obverse)",
+      "artist": "佚名",
+      "year": "late 1800s",
+      "medium": "Painting",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/1998.286.a",
+      "image": "https://openaccess-cdn.clevelandart.org/1998.286.a/1998.286.a_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/1998.286.a/1998.286.a_print.jpg",
+      "w": 900,
+      "h": 337,
+      "ratio": 2.671,
+      "palette": [
+        "#5c4831",
+        "#b69063",
+        "#987852",
+        "#362d22",
+        "#c09869"
+      ],
+      "plate": 4
+    },
+    {
+      "id": "cma-130940",
+      "title": "Tall Bamboo and Distant Mountains, after Wang Meng",
+      "artist": "Wang Hui",
+      "year": "1694",
+      "medium": "Painting",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/1953.629",
+      "image": "https://openaccess-cdn.clevelandart.org/1953.629/1953.629_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/1953.629/1953.629_print.jpg",
+      "w": 451,
+      "h": 893,
+      "ratio": 0.505,
+      "palette": [
+        "#e7d2ab",
+        "#af9873",
+        "#cfb790",
+        "#937e5c",
+        "#e2cca5"
+      ],
+      "plate": 5
+    },
+    {
+      "id": "va-O323657",
+      "title": "Screen",
+      "artist": "Huntley & Palmers",
+      "year": "1913",
+      "medium": "Biscuit tin",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O323657/",
+      "image": "https://framemark.vam.ac.uk/collections/2019ME3209/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2019ME3209/full/!1600,1600/0/default.jpg",
+      "w": 960,
+      "h": 960,
+      "ratio": 1.0,
+      "palette": [
+        "#bebbbe",
+        "#b09182",
+        "#2b2620",
+        "#614f43",
+        "#867967"
+      ],
+      "plate": 6
+    },
+    {
+      "id": "va-O1519186",
+      "title": "Mitate No.73 - Standing Screen (Tsuitate)",
+      "artist": "Shiomi, Nana",
+      "year": "2006",
+      "medium": "Woodcut",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O1519186/",
+      "image": "https://framemark.vam.ac.uk/collections/2024NX2076/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2024NX2076/full/!1600,1600/0/default.jpg",
+      "w": 956,
+      "h": 960,
+      "ratio": 0.996,
+      "palette": [
+        "#060000",
+        "#533b30",
+        "#bfb7aa",
+        "#ba9e63",
+        "#967f4d"
+      ],
+      "plate": 7
+    },
+    {
+      "id": "cma-121931",
+      "title": "Ink Cake with Wang Ziqiao",
+      "artist": "Fang Yulu",
+      "year": "c. 1600s",
+      "medium": "Miscellaneous",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/1942.233",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.233/1942.233_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/1942.233/1942.233_print.jpg",
+      "w": 865,
+      "h": 900,
+      "ratio": 0.961,
+      "palette": [
+        "#43413e",
+        "#898177",
+        "#8e724d",
+        "#665a4a",
+        "#4c4c4b"
+      ],
+      "plate": 8
+    },
+    {
+      "id": "va-O1734462",
+      "title": "Portrait of two Standing Japanese Women",
+      "artist": "Farsari, Adolfo",
+      "year": "late 19th century",
+      "medium": "Photograph",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O1734462/",
+      "image": "https://framemark.vam.ac.uk/collections/2025PG8560/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2025PG8560/full/!1600,1600/0/default.jpg",
+      "w": 776,
+      "h": 960,
+      "ratio": 0.808,
+      "palette": [
+        "#ece0cf",
+        "#c4baa9",
+        "#857f73",
+        "#f1e6d6",
+        "#f5ecde"
+      ],
+      "plate": 9
+    },
+    {
+      "id": "va-O1519140",
+      "title": "Mitate No.39 - Screen (Shoji)",
+      "artist": "Shiomi, Nana",
+      "year": "2001",
+      "medium": "Woodcut",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O1519140/",
+      "image": "https://framemark.vam.ac.uk/collections/2024NX2041/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2024NX2041/full/!1600,1600/0/default.jpg",
+      "w": 960,
+      "h": 950,
+      "ratio": 1.011,
+      "palette": [
+        "#d8d5d0",
+        "#060000",
+        "#66543c",
+        "#c6bdac",
+        "#e2dfda"
+      ],
+      "plate": 10
+    },
+    {
+      "id": "va-O81642",
+      "title": "A New Book of Chinese Ornaments Invented & Engraved by J. Pillement 1755",
+      "artist": "Pillement, Jean",
+      "year": "1755",
+      "medium": "Print",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O81642/",
+      "image": "https://framemark.vam.ac.uk/collections/2006AM3136/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2006AM3136/full/!1600,1600/0/default.jpg",
+      "w": 802,
+      "h": 960,
+      "ratio": 0.835,
+      "palette": [
+        "#141a1d",
+        "#fdfae7",
+        "#c5c4b2",
+        "#4d4f50",
+        "#fefeee"
+      ],
+      "plate": 11
+    }
+  ]
+}

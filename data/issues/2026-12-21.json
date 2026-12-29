@@ -1,0 +1,336 @@
+{
+  "number": 6,
+  "code": "No.006",
+  "date": "2026-12-21",
+  "title": "街角瞬间",
+  "subtitle": "十九与二十世纪街头的人、影子与标牌",
+  "kicker": "纪实摄影 · 光影",
+  "essay": "不需要戏剧化修图，一条湿润石板路、一块斜挂的老招牌、几个匆匆走过的剪影，就构成了充满电影感的街景。这一期整理了早期街拍档案，看看前人如何用距离感保留尊严与气氛。",
+  "prompt": "看看摄影师把前景、中景和背景里的哪两个元素放到了同一条对角线上。",
+  "palette": [
+    "#ede8e3",
+    "#c8bd9f",
+    "#7a6d5c",
+    "#5c4f45",
+    "#35322c"
+  ],
+  "museums": [
+    "CMA",
+    "V&A"
+  ],
+  "count": 12,
+  "cover": "https://framemark.vam.ac.uk/collections/2010EJ6071/full/!960,960/0/default.jpg",
+  "coverRatio": 0.75,
+  "coverTitle": "Street scene",
+  "spreads": [
+    {
+      "type": "solo-mat",
+      "count": 1
+    },
+    {
+      "type": "diptych-asym",
+      "count": 2,
+      "flip": false
+    },
+    {
+      "type": "bleed-wide",
+      "count": 1
+    },
+    {
+      "type": "triptych",
+      "count": 3
+    },
+    {
+      "type": "offset-quiet",
+      "count": 1,
+      "flip": true
+    },
+    {
+      "type": "diptych-asym",
+      "count": 2,
+      "flip": true
+    },
+    {
+      "type": "diptych-even",
+      "count": 2
+    }
+  ],
+  "works": [
+    {
+      "id": "va-O139506",
+      "title": "Street scene",
+      "artist": "Jones, Calvert Richard (Rev.)",
+      "year": "ca.1848",
+      "medium": "Photograph",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O139506/",
+      "image": "https://framemark.vam.ac.uk/collections/2010EJ6071/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2010EJ6071/full/!1600,1600/0/default.jpg",
+      "w": 720,
+      "h": 960,
+      "ratio": 0.75,
+      "palette": [
+        "#ede8e3",
+        "#dfd3c0",
+        "#bb9c7b",
+        "#8f654d",
+        "#ebe4de"
+      ],
+      "plate": 1
+    },
+    {
+      "id": "cma-155006",
+      "title": "Notre Dame de Paris",
+      "artist": "Charles Soulier",
+      "year": "early 1860s",
+      "medium": "Photograph",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/1989.56",
+      "image": "https://openaccess-cdn.clevelandart.org/1989.56/1989.56_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/1989.56/1989.56_print.jpg",
+      "w": 704,
+      "h": 893,
+      "ratio": 0.788,
+      "palette": [
+        "#c8bd9f",
+        "#7a6d5c",
+        "#ab9d83",
+        "#dad2b8",
+        "#958772"
+      ],
+      "plate": 2
+    },
+    {
+      "id": "va-O234537",
+      "title": "Guy Little Theatrical Photograph",
+      "artist": "London Stereoscopic and Photographic Company",
+      "year": "1864",
+      "medium": "Photograph",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O234537/",
+      "image": "https://framemark.vam.ac.uk/collections/2009CA4416/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2009CA4416/full/!1600,1600/0/default.jpg",
+      "w": 647,
+      "h": 960,
+      "ratio": 0.674,
+      "palette": [
+        "#5c4f45",
+        "#cbbca0",
+        "#7e6f60",
+        "#b1a289",
+        "#9a8b77"
+      ],
+      "plate": 3
+    },
+    {
+      "id": "va-O1248970",
+      "title": "Street Level",
+      "artist": "Robert Brownjohn",
+      "year": "1961",
+      "medium": "Photograph",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O1248970/",
+      "image": "https://framemark.vam.ac.uk/collections/2012FN6559/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2012FN6559/full/!1600,1600/0/default.jpg",
+      "w": 960,
+      "h": 720,
+      "ratio": 1.333,
+      "palette": [
+        "#35322c",
+        "#f3ecdc",
+        "#1e1b16",
+        "#7d7a71",
+        "#2b2722"
+      ],
+      "plate": 4
+    },
+    {
+      "id": "va-O1746366",
+      "title": "Fleet Street",
+      "artist": "Benington, Walter",
+      "year": "ca. 1905",
+      "medium": "Photograph",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O1746366/",
+      "image": "https://framemark.vam.ac.uk/collections/2025PG9409/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2025PG9409/full/!1600,1600/0/default.jpg",
+      "w": 684,
+      "h": 960,
+      "ratio": 0.713,
+      "palette": [
+        "#978f82",
+        "#010101",
+        "#5d5551",
+        "#978e80",
+        "#948b7f"
+      ],
+      "plate": 5
+    },
+    {
+      "id": "va-O235389",
+      "title": "Guy Little Theatrical Photograph",
+      "artist": "London Stereoscopic and Photographic Company",
+      "year": "1864",
+      "medium": "Photograph",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O235389/",
+      "image": "https://framemark.vam.ac.uk/collections/2009CA4193/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2009CA4193/full/!1600,1600/0/default.jpg",
+      "w": 633,
+      "h": 960,
+      "ratio": 0.659,
+      "palette": [
+        "#bbac93",
+        "#7b6c5d",
+        "#5d4f45",
+        "#928270",
+        "#cec0a7"
+      ],
+      "plate": 6
+    },
+    {
+      "id": "va-O235380",
+      "title": "Guy Little Theatrical Photograph",
+      "artist": "London Stereoscopic and Photographic Company",
+      "year": "1864",
+      "medium": "Photograph",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O235380/",
+      "image": "https://framemark.vam.ac.uk/collections/2009CA4199/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2009CA4199/full/!1600,1600/0/default.jpg",
+      "w": 651,
+      "h": 960,
+      "ratio": 0.678,
+      "palette": [
+        "#65574c",
+        "#c0b299",
+        "#d5cab3",
+        "#7d6f60",
+        "#978a77"
+      ],
+      "plate": 7
+    },
+    {
+      "id": "va-O234552",
+      "title": "Guy Little Theatrical Photograph",
+      "artist": "London Stereoscopic and Photographic Company",
+      "year": "1864",
+      "medium": "Photograph",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O234552/",
+      "image": "https://framemark.vam.ac.uk/collections/2009CA4405/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2009CA4405/full/!1600,1600/0/default.jpg",
+      "w": 650,
+      "h": 960,
+      "ratio": 0.677,
+      "palette": [
+        "#5f4f42",
+        "#b0a289",
+        "#8d7e69",
+        "#746454",
+        "#0c0909"
+      ],
+      "plate": 8
+    },
+    {
+      "id": "va-O234539",
+      "title": "Guy Little Theatrical Photograph",
+      "artist": "London Stereoscopic and Photographic Company",
+      "year": "1864",
+      "medium": "Photograph",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O234539/",
+      "image": "https://framemark.vam.ac.uk/collections/2009CA4218/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2009CA4218/full/!1600,1600/0/default.jpg",
+      "w": 654,
+      "h": 960,
+      "ratio": 0.681,
+      "palette": [
+        "#c2b396",
+        "#6b5846",
+        "#8f7b61",
+        "#a79475",
+        "#15100d"
+      ],
+      "plate": 9
+    },
+    {
+      "id": "cma-135299",
+      "title": "Adeline Ravoux",
+      "artist": "Vincent van Gogh",
+      "year": "1890",
+      "medium": "Painting",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/1958.31",
+      "image": "https://openaccess-cdn.clevelandart.org/1958.31/1958.31_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/1958.31/1958.31_print.jpg",
+      "w": 900,
+      "h": 897,
+      "ratio": 1.003,
+      "palette": [
+        "#110e0f",
+        "#7ca889",
+        "#183030",
+        "#aba879",
+        "#3e604e"
+      ],
+      "plate": 10
+    },
+    {
+      "id": "cma-168598",
+      "title": "Rue Jean-de-Beauvais. Vue prise de la rue des Écoles vers la boulevard Saint-Germain, en t",
+      "artist": "Charles Marville",
+      "year": "1865–69",
+      "medium": "Photograph",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/2010.320",
+      "image": "https://openaccess-cdn.clevelandart.org/2010.320/2010.320_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/2010.320/2010.320_print.jpg",
+      "w": 707,
+      "h": 893,
+      "ratio": 0.792,
+      "palette": [
+        "#d8d3c7",
+        "#635450",
+        "#443735",
+        "#95867c",
+        "#c5bbac"
+      ],
+      "plate": 11
+    },
+    {
+      "id": "cma-325421",
+      "title": "Recruiting Sergeants at Westminster",
+      "artist": "John Thomson",
+      "year": "1877",
+      "medium": "Photograph",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/2019.50",
+      "image": "https://openaccess-cdn.clevelandart.org/2019.50/2019.50_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/2019.50/2019.50_print.jpg",
+      "w": 710,
+      "h": 900,
+      "ratio": 0.789,
+      "palette": [
+        "#512d25",
+        "#95796c",
+        "#d8ccb7",
+        "#baa596",
+        "#836458"
+      ],
+      "plate": 12
+    }
+  ]
+}

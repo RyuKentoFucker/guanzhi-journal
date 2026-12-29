@@ -1,0 +1,313 @@
+{
+  "number": 8,
+  "code": "No.008",
+  "date": "2026-12-23",
+  "title": "暗夜铜版",
+  "subtitle": "蚀刻线条里的微光与沉思",
+  "kicker": "古典版画 · 明暗",
+  "essay": "铜版与美柔汀在金属板上刻出极细的交叉排线，让黑色不再平整，而是像天鹅绒一样吸收又反射微光。今晚调暗屏幕，把这期当作走进一间静悄悄的暗房版画展。",
+  "prompt": "点击任意作品切换「对角线」参考线，看看微弱的高光是否恰好落在视觉交点附近。",
+  "palette": [
+    "#b39a57",
+    "#cbbc95",
+    "#f1e9dd",
+    "#6a6761",
+    "#36332f"
+  ],
+  "museums": [
+    "CMA",
+    "V&A"
+  ],
+  "count": 11,
+  "cover": "https://framemark.vam.ac.uk/collections/2013GU6694/full/!960,960/0/default.jpg",
+  "coverRatio": 0.63,
+  "coverTitle": "Nocturne",
+  "spreads": [
+    {
+      "type": "solo-mat",
+      "count": 1
+    },
+    {
+      "type": "diptych-asym",
+      "count": 2,
+      "flip": false
+    },
+    {
+      "type": "bleed-wide",
+      "count": 1
+    },
+    {
+      "type": "triptych",
+      "count": 3
+    },
+    {
+      "type": "diptych-asym",
+      "count": 2,
+      "flip": true
+    },
+    {
+      "type": "offset-quiet",
+      "count": 1,
+      "flip": false
+    },
+    {
+      "type": "solo-mat",
+      "count": 1
+    }
+  ],
+  "works": [
+    {
+      "id": "va-O526665",
+      "title": "Nocturne",
+      "artist": "Worth, Jean-Charles",
+      "year": "late 1925",
+      "medium": "Fashion design",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O526665/",
+      "image": "https://framemark.vam.ac.uk/collections/2013GU6694/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2013GU6694/full/!1600,1600/0/default.jpg",
+      "w": 605,
+      "h": 960,
+      "ratio": 0.63,
+      "palette": [
+        "#b39a57",
+        "#cbbc95",
+        "#81844b",
+        "#b79f5c",
+        "#ae9957"
+      ],
+      "plate": 1
+    },
+    {
+      "id": "va-O1023398",
+      "title": "The Lonely Tower",
+      "artist": "Samuel Palmer",
+      "year": "1879",
+      "medium": "Etching",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O1023398/",
+      "image": "https://framemark.vam.ac.uk/collections/2011EN0918/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2011EN0918/full/!1600,1600/0/default.jpg",
+      "w": 960,
+      "h": 720,
+      "ratio": 1.333,
+      "palette": [
+        "#f1e9dd",
+        "#6a6761",
+        "#514f4d",
+        "#c7c1b4",
+        "#7c786f"
+      ],
+      "plate": 2
+    },
+    {
+      "id": "cma-104317",
+      "title": "Nocturne, Salute",
+      "artist": "James McNeill Whistler",
+      "year": "1879–80",
+      "medium": "Print",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/1922.454",
+      "image": "https://openaccess-cdn.clevelandart.org/1922.454/1922.454_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/1922.454/1922.454_print.jpg",
+      "w": 1263,
+      "h": 874,
+      "ratio": 1.445,
+      "palette": [
+        "#baac8b",
+        "#877858",
+        "#a19270",
+        "#d2cab3",
+        "#aa9c7a"
+      ],
+      "plate": 3
+    },
+    {
+      "id": "va-O761812",
+      "title": "The Bellman",
+      "artist": "Samuel Palmer",
+      "year": "1879",
+      "medium": "Etching",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O761812/",
+      "image": "https://framemark.vam.ac.uk/collections/2011EN0891/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2011EN0891/full/!1600,1600/0/default.jpg",
+      "w": 960,
+      "h": 720,
+      "ratio": 1.333,
+      "palette": [
+        "#f2f0e8",
+        "#67645e",
+        "#464545",
+        "#8a867b",
+        "#dddbcf"
+      ],
+      "plate": 4
+    },
+    {
+      "id": "cma-135295",
+      "title": "Christ Preaching ('La Petite Tombe')",
+      "artist": "Rembrandt van Rijn",
+      "year": "c. 1652",
+      "medium": "Print",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/1958.306",
+      "image": "https://openaccess-cdn.clevelandart.org/1958.306/1958.306_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/1958.306/1958.306_print.jpg",
+      "w": 1180,
+      "h": 893,
+      "ratio": 1.321,
+      "palette": [
+        "#55514b",
+        "#b4ada1",
+        "#353330",
+        "#918b81",
+        "#d9d3c9"
+      ],
+      "plate": 5
+    },
+    {
+      "id": "va-O528401",
+      "title": "Nocturne",
+      "artist": "Worth, Jean-Charles",
+      "year": "early 1923",
+      "medium": "Fashion design",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O528401/",
+      "image": "https://framemark.vam.ac.uk/collections/2013GR4902/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2013GR4902/full/!1600,1600/0/default.jpg",
+      "w": 720,
+      "h": 960,
+      "ratio": 0.75,
+      "palette": [
+        "#cfcac0",
+        "#bdaf89",
+        "#433e3f",
+        "#d6d1c6",
+        "#d0ccc4"
+      ],
+      "plate": 6
+    },
+    {
+      "id": "cma-162193",
+      "title": "The Blindness of Tobit: The Large Plate",
+      "artist": "Rembrandt van Rijn",
+      "year": "1651",
+      "medium": "Print",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/2002.10",
+      "image": "https://openaccess-cdn.clevelandart.org/2002.10/2002.10_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/2002.10/2002.10_print.jpg",
+      "w": 726,
+      "h": 893,
+      "ratio": 0.813,
+      "palette": [
+        "#b5a99b",
+        "#857d72",
+        "#3f3c37",
+        "#5f5a51",
+        "#cec2b3"
+      ],
+      "plate": 7
+    },
+    {
+      "id": "cma-104325",
+      "title": "Nocturne: Palaces",
+      "artist": "James McNeill Whistler",
+      "year": "1879–80",
+      "medium": "Print",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/1922.461",
+      "image": "https://openaccess-cdn.clevelandart.org/1922.461/1922.461_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/1922.461/1922.461_print.jpg",
+      "w": 608,
+      "h": 893,
+      "ratio": 0.681,
+      "palette": [
+        "#5f5347",
+        "#a59580",
+        "#827261",
+        "#453d36",
+        "#cccabe"
+      ],
+      "plate": 8
+    },
+    {
+      "id": "va-O682125",
+      "title": "Making a Night of It",
+      "artist": "Cruikshank, George",
+      "year": "ca. 1836",
+      "medium": "Print",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O682125/",
+      "image": "https://framemark.vam.ac.uk/collections/2009CP7473/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2009CP7473/full/!1600,1600/0/default.jpg",
+      "w": 802,
+      "h": 960,
+      "ratio": 0.835,
+      "palette": [
+        "#e3dcd8",
+        "#c7bdba",
+        "#988f8c",
+        "#6b625f",
+        "#e4deda"
+      ],
+      "plate": 9
+    },
+    {
+      "id": "cma-118883",
+      "title": "Nocturne: Palaces",
+      "artist": "James McNeill Whistler",
+      "year": "1886",
+      "medium": "Print",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/1940.1086",
+      "image": "https://openaccess-cdn.clevelandart.org/1940.1086/1940.1086_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/1940.1086/1940.1086_print.jpg",
+      "w": 600,
+      "h": 893,
+      "ratio": 0.672,
+      "palette": [
+        "#b0a392",
+        "#5a5147",
+        "#776c5e",
+        "#d4cdb9",
+        "#9c9080"
+      ],
+      "plate": 10
+    },
+    {
+      "id": "va-O895799",
+      "title": "The Rest on the Flight: a night piece",
+      "artist": "Rembrandt van Rijn",
+      "year": "ca. 1644",
+      "medium": "Print",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O895799/",
+      "image": "https://framemark.vam.ac.uk/collections/2018LG5996/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2018LG5996/full/!1600,1600/0/default.jpg",
+      "w": 654,
+      "h": 960,
+      "ratio": 0.681,
+      "palette": [
+        "#36332f",
+        "#c7bcaa",
+        "#665d52",
+        "#1f1d1a",
+        "#a79b89"
+      ],
+      "plate": 11
+    }
+  ]
+}

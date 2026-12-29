@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>观止 — 每日审美期刊</title>
+  <meta name="description" content="每天一期口袋画册：精选 10–12 件无 AI 开放博物馆高清海报、东亚版画、建筑摄影与书籍装帧。支持暗房/宣纸双主题、构图透视参考线与主色板提取。" />
+  <meta property="og:title" content="观止 — 每日审美期刊" />
+  <meta property="og:description" content="像翻实体画册一样，每天只看一期来自 V&A、大都会与克利夫兰美术馆的精选特刊。" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%272%27 fill=%27%230e0d0c%27/%3E%3Crect x=%276%27 y=%276%27 width=%2720%27 height=%2720%27 fill=%27none%27 stroke=%27%23eae6df%27 stroke-width=%271.2%27/%3E%3Cline x1=%2716%27 y1=%276%27 x2=%2716%27 y2=%2726%27 stroke=%27%2382a6ad%27 stroke-width=%271%27/%3E%3C/svg%3E" />
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('guanzhi_journal_theme');
+        if (t === 'light' || t === 'dark') {
+          document.documentElement.setAttribute('data-theme', t);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="masthead-left">
+        <a href="#/" class="brand" id="brandLink" aria-label="观止首页">观止</a>
+        <span class="masthead-sep" aria-hidden="true"></span>
+        <span class="masthead-meta" id="headerIssueMeta">每日审美期刊</span>
+      </div>
+
+      <nav class="masthead-nav" aria-label="主导航">
+        <a href="#/" class="nav-link" data-nav="issue">本期</a>
+        <a href="#/archive" class="nav-link" data-nav="archive">往期</a>
+        <a href="#/about" class="nav-link" data-nav="about">关于</a>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="切换暗房或宣纸画廊主题" title="切换暗房 / 宣纸">
+          <svg id="themeIcon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"></svg>
+          <span class="theme-label" id="themeLabel">宣纸</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app" class="app-main">
+    <div class="boot-state" id="bootState">
+      <span class="boot-title">观止</span>
+      <span class="boot-sub">正在展开今日画册…</span>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="siteFooter">
+    <div class="footer-inner">
+      <div class="footer-left">
+        <span class="footer-mark">观止</span>
+        <span class="footer-copy">每日一期 · 精选自 V&amp;A、大都会与克利夫兰美术馆公开馆藏（无 AI 生成图）</span>
+      </div>
+      <div class="footer-right">
+        <a href="#/archive">往期日历</a>
+        <span aria-hidden="true">·</span>
+        <a href="#/about">刊物说明</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Plate Study Viewer (Loupe with Composition Guides & Extracted Palette) -->
+  <div class="loupe" id="loupe" role="dialog" aria-modal="true" aria-label="作品细看与构图透视" hidden>
+    <div class="loupe-topbar">
+      <div class="loupe-pos" id="loupePos">Plate 01 / 11</div>
+      <div class="guide-switch" role="group" aria-label="构图透视参考线">
+        <span class="guide-prefix">构图线</span>
+        <button type="button" data-guide="none" class="active">无</button>
+        <button type="button" data-guide="thirds">三分</button>
+        <button type="button" data-guide="diagonal">对角</button>
+        <button type="button" data-guide="center">中轴</button>
+        <button type="button" data-guide="root2">√2</button>
+      </div>
+      <button type="button" class="loupe-close" id="loupeClose" aria-label="关闭 (Esc)">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+
+    <div class="loupe-body">
+      <div class="loupe-stage" id="loupeStage">
+        <button type="button" class="loupe-nav prev" id="loupePrev" aria-label="上一张 (←)">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+
+        <div class="loupe-frame" id="loupeFrame">
+          <img id="loupeImg" src="" alt="" />
+          <svg class="guide-svg" id="guideSvg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"></svg>
+        </div>
+
+        <button type="button" class="loupe-nav next" id="loupeNext" aria-label="下一张 (→)">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><polyline points="9 18 15 12 9 6"/></svg>
+        </button>
+      </div>
+
+      <aside class="loupe-side">
+        <div class="loupe-info">
+          <div class="loupe-plate-label" id="loupePlateLabel">Plate 01</div>
+          <h2 class="loupe-title" id="loupeTitle"></h2>
+          <dl class="loupe-meta" id="loupeMeta"></dl>
+        </div>
+
+        <div class="loupe-palette-section">
+          <div class="loupe-sec-head">
+            <span>画面主色提取</span>
+            <span class="loupe-sec-hint">点击色块复制</span>
+          </div>
+          <div class="loupe-swatches" id="loupeSwatches"></div>
+        </div>
+
+        <div class="loupe-links">
+          <a id="loupeFullLink" href="#" target="_blank" rel="noopener" class="loupe-link-btn">查看馆藏高清原图 <span aria-hidden="true">↗</span></a>
+          <a id="loupeSourceLink" href="#" target="_blank" rel="noopener" class="loupe-link-btn primary">前往博物馆档案页 <span aria-hidden="true">↗</span></a>
+        </div>
+
+        <div class="loupe-keys">
+          <span><kbd>←</kbd> <kbd>→</kbd> 翻看</span>
+          <span><kbd>G</kbd> 切换构图线</span>
+          <span><kbd>Esc</kbd> 返回画册</span>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

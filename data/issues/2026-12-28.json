@@ -1,0 +1,286 @@
+{
+  "number": 13,
+  "code": "No.013",
+  "date": "2026-12-28",
+  "title": "商号与纹章",
+  "subtitle": "老包装、药瓶标签与徽记的克制",
+  "kicker": "品牌识别 · 包装",
+  "essay": "在过度营销出现之前，一只火柴盒、一瓶墨水或一家茶叶铺的标签，就已经把字体、边框、小插画与纸张材质配合得严丝合缝。本期带你翻阅跨越百年的包装与商业视觉档案。",
+  "prompt": "观察标签里的信息层级：名称、产地、说明文字分别靠什么区分——字号、粗细，还是颜色？",
+  "palette": [
+    "#777e82",
+    "#b6b5ac",
+    "#f7f8f4",
+    "#12070d",
+    "#ded6cd"
+  ],
+  "museums": [
+    "CMA",
+    "MET",
+    "V&A"
+  ],
+  "count": 10,
+  "cover": "https://framemark.vam.ac.uk/collections/2017JW0411/full/!960,960/0/default.jpg",
+  "coverRatio": 0.749,
+  "coverTitle": "A World of Discovery 100 Experiments Set",
+  "spreads": [
+    {
+      "type": "solo-mat",
+      "count": 1
+    },
+    {
+      "type": "diptych-asym",
+      "count": 2,
+      "flip": false
+    },
+    {
+      "type": "bleed-wide",
+      "count": 1
+    },
+    {
+      "type": "diptych-even",
+      "count": 2
+    },
+    {
+      "type": "offset-quiet",
+      "count": 1,
+      "flip": true
+    },
+    {
+      "type": "triptych",
+      "count": 3
+    }
+  ],
+  "works": [
+    {
+      "id": "va-O1386792",
+      "title": "A World of Discovery 100 Experiments Set",
+      "artist": "Towers Noble",
+      "year": "ca.1985",
+      "medium": "design",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O1386792/",
+      "image": "https://framemark.vam.ac.uk/collections/2017JW0411/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2017JW0411/full/!1600,1600/0/default.jpg",
+      "w": 719,
+      "h": 960,
+      "ratio": 0.749,
+      "palette": [
+        "#777e82",
+        "#b6b5ac",
+        "#93653b",
+        "#475566",
+        "#aea383"
+      ],
+      "plate": 1
+    },
+    {
+      "id": "va-O189224",
+      "title": "One Thousand Years of Trouble",
+      "artist": "Designers Republic",
+      "year": "1987",
+      "medium": "Record Sleeve",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O189224/",
+      "image": "https://framemark.vam.ac.uk/collections/2006BF3106/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2006BF3106/full/!1600,1600/0/default.jpg",
+      "w": 960,
+      "h": 954,
+      "ratio": 1.006,
+      "palette": [
+        "#f7f8f4",
+        "#12070d",
+        "#845323",
+        "#eae0b9",
+        "#14080e"
+      ],
+      "plate": 2
+    },
+    {
+      "id": "va-O249870",
+      "title": "Wish package",
+      "artist": "Franck, Kaj",
+      "year": "1954",
+      "medium": "Tumbler",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O249870/",
+      "image": "https://framemark.vam.ac.uk/collections/2020MN3719/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2020MN3719/full/!1600,1600/0/default.jpg",
+      "w": 640,
+      "h": 960,
+      "ratio": 0.667,
+      "palette": [
+        "#b2b0b1",
+        "#361014",
+        "#634e4a",
+        "#a8a6a6",
+        "#afadae"
+      ],
+      "plate": 3
+    },
+    {
+      "id": "met-815801",
+      "title": "Trade card",
+      "artist": "Anonymous, British, 19th century",
+      "year": "19th century",
+      "medium": "Print, Trade Card",
+      "source": "The Metropolitan Museum of Art",
+      "sourceShort": "MET",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/815801",
+      "image": "https://images.metmuseum.org/CRDImages/dp/web-large/DP884980.jpg",
+      "fullImage": "https://images.metmuseum.org/CRDImages/dp/original/DP884980.jpg",
+      "w": 599,
+      "h": 425,
+      "ratio": 1.409,
+      "palette": [
+        "#ded6cd",
+        "#95918e",
+        "#b0aba6",
+        "#696464",
+        "#d5cdc5"
+      ],
+      "plate": 4
+    },
+    {
+      "id": "va-O189250",
+      "title": "Very Metal Noise Pollution",
+      "artist": "Designers Republic",
+      "year": "1989",
+      "medium": "Record Sleeve",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O189250/",
+      "image": "https://framemark.vam.ac.uk/collections/2006BF3102/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2006BF3102/full/!1600,1600/0/default.jpg",
+      "w": 679,
+      "h": 960,
+      "ratio": 0.707,
+      "palette": [
+        "#eeede7",
+        "#ab97a1",
+        "#d3cec7",
+        "#593f6d",
+        "#dedbd6"
+      ],
+      "plate": 5
+    },
+    {
+      "id": "va-O1386793",
+      "title": "A World of Discovery",
+      "artist": "Towers Noble",
+      "year": "1980s",
+      "medium": "Design",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O1386793/",
+      "image": "https://framemark.vam.ac.uk/collections/2017JW0420/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2017JW0420/full/!1600,1600/0/default.jpg",
+      "w": 756,
+      "h": 960,
+      "ratio": 0.787,
+      "palette": [
+        "#949b9e",
+        "#e4e4db",
+        "#222a30",
+        "#a19268",
+        "#4a4955"
+      ],
+      "plate": 6
+    },
+    {
+      "id": "va-O249863",
+      "title": "Wish package",
+      "artist": "Franck, Kaj",
+      "year": "1954",
+      "medium": "Tumbler",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O249863/",
+      "image": "https://framemark.vam.ac.uk/collections/2020MN3720/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2020MN3720/full/!1600,1600/0/default.jpg",
+      "w": 640,
+      "h": 960,
+      "ratio": 0.667,
+      "palette": [
+        "#adaaaa",
+        "#989283",
+        "#645e45",
+        "#b3b1b2",
+        "#b1aeae"
+      ],
+      "plate": 7
+    },
+    {
+      "id": "met-817334",
+      "title": "Trade Card",
+      "artist": "Anonymous, British, 19th century",
+      "year": "19th century",
+      "medium": "Print, Trade Card",
+      "source": "The Metropolitan Museum of Art",
+      "sourceShort": "MET",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/817334",
+      "image": "https://images.metmuseum.org/CRDImages/dp/web-large/DP885049.jpg",
+      "fullImage": "https://images.metmuseum.org/CRDImages/dp/original/DP885049.jpg",
+      "w": 532,
+      "h": 624,
+      "ratio": 0.853,
+      "palette": [
+        "#e6e0d9",
+        "#82807e",
+        "#a8a5a1",
+        "#5b5a5b",
+        "#cfcac2"
+      ],
+      "plate": 8
+    },
+    {
+      "id": "cma-171570",
+      "title": "Nude Woman on a Broomstick (from Advertisement Series for Coloured Fabric, Beit & Co., Ham",
+      "artist": "Georg Tippel",
+      "year": "1890–1915",
+      "medium": "Print",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/2014.357",
+      "image": "https://openaccess-cdn.clevelandart.org/2014.357/2014.357_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/2014.357/2014.357_print.jpg",
+      "w": 579,
+      "h": 900,
+      "ratio": 0.643,
+      "palette": [
+        "#504e38",
+        "#eedec5",
+        "#3c3223",
+        "#e0ac8b",
+        "#a56f4c"
+      ],
+      "plate": 9
+    },
+    {
+      "id": "va-O1582915",
+      "title": "All Our Children",
+      "artist": "Bethany Williams",
+      "year": "2021",
+      "medium": "Bag",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O1582915/",
+      "image": "https://framemark.vam.ac.uk/collections/2021NC2705/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2021NC2705/full/!1600,1600/0/default.jpg",
+      "w": 720,
+      "h": 960,
+      "ratio": 0.75,
+      "palette": [
+        "#232323",
+        "#eee9d4",
+        "#5b5958",
+        "#cec394",
+        "#3f3e3d"
+      ],
+      "plate": 10
+    }
+  ]
+}

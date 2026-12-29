@@ -1,0 +1,337 @@
+{
+  "number": 4,
+  "code": "No.004",
+  "date": "2026-12-19",
+  "title": "石墙与天光",
+  "subtitle": "早期建筑摄影里的几何与时间",
+  "kicker": "摄影构图 · 建筑",
+  "essay": "早期大画幅摄影师等待漫长曝光时，光线被迫变得极其诚实：阳光切开廊柱、石阶与穹顶，把空间压成干净的明暗平面。这一期适合慢慢翻，体会镜头平视建筑时的庄重克制。",
+  "prompt": "找出每张照片里光从哪一侧进入，留意暗部是否保留了层次而不是一片死黑。",
+  "palette": [
+    "#e2d9c9",
+    "#af997b",
+    "#564852",
+    "#c0c0b0",
+    "#342c33"
+  ],
+  "museums": [
+    "CMA",
+    "MET",
+    "V&A"
+  ],
+  "count": 12,
+  "cover": "https://framemark.vam.ac.uk/collections/2016JE7137/full/!960,960/0/default.jpg",
+  "coverRatio": 0.743,
+  "coverTitle": "Architectural Photographs",
+  "spreads": [
+    {
+      "type": "solo-mat",
+      "count": 1
+    },
+    {
+      "type": "diptych-asym",
+      "count": 2,
+      "flip": false
+    },
+    {
+      "type": "bleed-wide",
+      "count": 1
+    },
+    {
+      "type": "triptych",
+      "count": 3
+    },
+    {
+      "type": "offset-quiet",
+      "count": 1,
+      "flip": true
+    },
+    {
+      "type": "diptych-asym",
+      "count": 2,
+      "flip": true
+    },
+    {
+      "type": "diptych-even",
+      "count": 2
+    }
+  ],
+  "works": [
+    {
+      "id": "va-O1346670",
+      "title": "Architectural Photographs",
+      "artist": "Bedford Lemere & Co.",
+      "year": "1872",
+      "medium": "Photograph",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O1346670/",
+      "image": "https://framemark.vam.ac.uk/collections/2016JE7137/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2016JE7137/full/!1600,1600/0/default.jpg",
+      "w": 713,
+      "h": 960,
+      "ratio": 0.743,
+      "palette": [
+        "#e2d9c9",
+        "#af997b",
+        "#3c2c26",
+        "#604e43",
+        "#8c7866"
+      ],
+      "plate": 1
+    },
+    {
+      "id": "va-O1346957",
+      "title": "Architectural Photographs",
+      "artist": "Bedford Lemere & Co.",
+      "year": "1872",
+      "medium": "Photograph",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O1346957/",
+      "image": "https://framemark.vam.ac.uk/collections/2016JE7255/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2016JE7255/full/!1600,1600/0/default.jpg",
+      "w": 960,
+      "h": 720,
+      "ratio": 1.333,
+      "palette": [
+        "#e8e0d1",
+        "#d2bfa6",
+        "#55443f",
+        "#bea993",
+        "#a18c7d"
+      ],
+      "plate": 2
+    },
+    {
+      "id": "cma-452652",
+      "title": "Temple of Athene Nike. Venus Victrix—Wingless Victory",
+      "artist": "Dimitrios Constantin",
+      "year": "c. 1850s–60s",
+      "medium": "Photograph",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/2022.17",
+      "image": "https://openaccess-cdn.clevelandart.org/2022.17/2022.17_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/2022.17/2022.17_print.jpg",
+      "w": 900,
+      "h": 691,
+      "ratio": 1.302,
+      "palette": [
+        "#d8d1c8",
+        "#9c8e81",
+        "#bdb5a6",
+        "#635752",
+        "#dcd6cd"
+      ],
+      "plate": 3
+    },
+    {
+      "id": "va-O1814228",
+      "title": "Ruins of a Stone Building",
+      "artist": "Ware, Mike",
+      "year": "ca. 1980-1990",
+      "medium": "Photograph",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O1814228/",
+      "image": "https://framemark.vam.ac.uk/collections/2026PM6883/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2026PM6883/full/!1600,1600/0/default.jpg",
+      "w": 960,
+      "h": 801,
+      "ratio": 1.199,
+      "palette": [
+        "#564852",
+        "#f4efec",
+        "#a69da9",
+        "#020202",
+        "#d1cace"
+      ],
+      "plate": 4
+    },
+    {
+      "id": "met-283146",
+      "title": "Béni Haçan, Architecture Hypogéenne, Tombeau d'Amoneï",
+      "artist": "Félix Teynard",
+      "year": "1851–52",
+      "medium": "Photograph",
+      "source": "The Metropolitan Museum of Art",
+      "sourceShort": "MET",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/283146",
+      "image": "https://images.metmuseum.org/CRDImages/ph/web-large/DP144517.jpg",
+      "fullImage": "https://images.metmuseum.org/CRDImages/ph/original/DP144517.jpg",
+      "w": 600,
+      "h": 481,
+      "ratio": 1.247,
+      "palette": [
+        "#e5decc",
+        "#5e4b42",
+        "#423733",
+        "#7c6557",
+        "#bfaa94"
+      ],
+      "plate": 5
+    },
+    {
+      "id": "va-O1778612",
+      "title": "Port scene with boats and stone buildings",
+      "artist": "Evans, Clayton",
+      "year": "ca. mid 20th century",
+      "medium": "photograph",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O1778612/",
+      "image": "https://framemark.vam.ac.uk/collections/2025PJ6992/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2025PJ6992/full/!1600,1600/0/default.jpg",
+      "w": 960,
+      "h": 769,
+      "ratio": 1.248,
+      "palette": [
+        "#eee7d4",
+        "#9d9790",
+        "#756f69",
+        "#121110",
+        "#9a948b"
+      ],
+      "plate": 6
+    },
+    {
+      "id": "cma-290410",
+      "title": "Maharaja of Rewa and Classmates",
+      "artist": "Raja Deen Dayal",
+      "year": "1886",
+      "medium": "Photograph",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/2016.266.19",
+      "image": "https://openaccess-cdn.clevelandart.org/2016.266.19/2016.266.19_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/2016.266.19/2016.266.19_print.jpg",
+      "w": 900,
+      "h": 660,
+      "ratio": 1.364,
+      "palette": [
+        "#654a3f",
+        "#9f8974",
+        "#4b2d23",
+        "#796052",
+        "#cab99e"
+      ],
+      "plate": 7
+    },
+    {
+      "id": "va-O1346965",
+      "title": "Architectural Photographs",
+      "artist": "Bedford Lemere & Co.",
+      "year": "1872",
+      "medium": "Photograph",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O1346965/",
+      "image": "https://framemark.vam.ac.uk/collections/2016JE7375/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2016JE7375/full/!1600,1600/0/default.jpg",
+      "w": 960,
+      "h": 732,
+      "ratio": 1.311,
+      "palette": [
+        "#eee5df",
+        "#594842",
+        "#bca892",
+        "#a38f7c",
+        "#d0c1af"
+      ],
+      "plate": 8
+    },
+    {
+      "id": "cma-157319",
+      "title": "Bridge of Shops, Srinagar, Kashmir",
+      "artist": "Samuel Bourne",
+      "year": "1864",
+      "medium": "Photograph",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/1994.185",
+      "image": "https://openaccess-cdn.clevelandart.org/1994.185/1994.185_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/1994.185/1994.185_print.jpg",
+      "w": 750,
+      "h": 608,
+      "ratio": 1.234,
+      "palette": [
+        "#5c5955",
+        "#c0c0b0",
+        "#23201e",
+        "#918f8a",
+        "#73706c"
+      ],
+      "plate": 9
+    },
+    {
+      "id": "va-O52719",
+      "title": "National Photographic Record and Survey",
+      "artist": "Stone, Benjamin Sir",
+      "year": "1902",
+      "medium": "Photograph",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O52719/",
+      "image": "https://framemark.vam.ac.uk/collections/2009CA9753/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2009CA9753/full/!1600,1600/0/default.jpg",
+      "w": 960,
+      "h": 742,
+      "ratio": 1.294,
+      "palette": [
+        "#f0e5d1",
+        "#d0c7bc",
+        "#ada49e",
+        "#57524e",
+        "#978e88"
+      ],
+      "plate": 10
+    },
+    {
+      "id": "cma-384299",
+      "title": "South Façade of the Quadrangle of the Nayak Darbar Hall, Thanjavur",
+      "artist": "Captain Linnaeus Tripe",
+      "year": "1858",
+      "medium": "Photograph",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/2020.213",
+      "image": "https://openaccess-cdn.clevelandart.org/2020.213/2020.213_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/2020.213/2020.213_print.jpg",
+      "w": 900,
+      "h": 726,
+      "ratio": 1.24,
+      "palette": [
+        "#635759",
+        "#eae4d5",
+        "#ab9a92",
+        "#91827f",
+        "#ccbead"
+      ],
+      "plate": 11
+    },
+    {
+      "id": "cma-384220",
+      "title": "Perumal Temple Vimana from Corner of Court, Madurai",
+      "artist": "Captain Linnaeus Tripe",
+      "year": "1858",
+      "medium": "Photograph",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/2020.209",
+      "image": "https://openaccess-cdn.clevelandart.org/2020.209/2020.209_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/2020.209/2020.209_print.jpg",
+      "w": 716,
+      "h": 900,
+      "ratio": 0.796,
+      "palette": [
+        "#d2cfbe",
+        "#342c33",
+        "#837375",
+        "#554950",
+        "#b0a29c"
+      ],
+      "plate": 12
+    }
+  ]
+}

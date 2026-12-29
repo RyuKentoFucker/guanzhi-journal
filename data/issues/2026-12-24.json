@@ -1,0 +1,285 @@
+{
+  "number": 9,
+  "code": "No.009",
+  "date": "2026-12-24",
+  "title": "静物与器形",
+  "subtitle": "陶器轮廓、釉色与安静的日常",
+  "kicker": "器物美学 · 釉色",
+  "essay": "好的器物并不喧哗。一只温润的青瓷瓶、一件素雅的茶碗，它的轮廓线、肩部弧度与釉面的微小开片，都是工业设计与色彩学最诚实的教科书。本期慢赏东方与欧洲静物器形。",
+  "prompt": "留意每件作品的底色是否刻意避开了刺眼的纯白？暖灰、石膏与暗木如何衬出釉色？",
+  "palette": [
+    "#534f4f",
+    "#85807f",
+    "#abada7",
+    "#1e1f1f",
+    "#d6d2cc"
+  ],
+  "museums": [
+    "CMA",
+    "MET"
+  ],
+  "count": 10,
+  "cover": "https://images.metmuseum.org/CRDImages/rl/web-large/1738-1.jpg",
+  "coverRatio": 0.75,
+  "coverTitle": "Small vase",
+  "spreads": [
+    {
+      "type": "solo-mat",
+      "count": 1
+    },
+    {
+      "type": "diptych-asym",
+      "count": 2,
+      "flip": false
+    },
+    {
+      "type": "bleed-wide",
+      "count": 1
+    },
+    {
+      "type": "diptych-even",
+      "count": 2
+    },
+    {
+      "type": "offset-quiet",
+      "count": 1,
+      "flip": true
+    },
+    {
+      "type": "triptych",
+      "count": 3
+    }
+  ],
+  "works": [
+    {
+      "id": "met-460679",
+      "title": "Small vase",
+      "artist": "Chinese",
+      "year": "19th century",
+      "medium": "Vase",
+      "source": "The Metropolitan Museum of Art",
+      "sourceShort": "MET",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/460679",
+      "image": "https://images.metmuseum.org/CRDImages/rl/web-large/1738-1.jpg",
+      "fullImage": "https://images.metmuseum.org/CRDImages/rl/original/1738-1.jpg",
+      "w": 468,
+      "h": 624,
+      "ratio": 0.75,
+      "palette": [
+        "#534f4f",
+        "#85807f",
+        "#6c6766",
+        "#c1bcb3",
+        "#585352"
+      ],
+      "plate": 1
+    },
+    {
+      "id": "cma-109532",
+      "title": "Melon-shaped Wine Ewer",
+      "artist": "佚名",
+      "year": "1100s-1200s",
+      "medium": "Ceramic",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/1928.173.a",
+      "image": "https://openaccess-cdn.clevelandart.org/1928.173.a/1928.173.a_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/1928.173.a/1928.173.a_print.jpg",
+      "w": 900,
+      "h": 871,
+      "ratio": 1.033,
+      "palette": [
+        "#abada7",
+        "#1e1f1f",
+        "#909188",
+        "#797972",
+        "#535451"
+      ],
+      "plate": 2
+    },
+    {
+      "id": "cma-123697",
+      "title": "Vase",
+      "artist": "Meissen Porcelain Factory",
+      "year": "1749",
+      "medium": "Ceramic",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/1944.229.2.a",
+      "image": "https://openaccess-cdn.clevelandart.org/1944.229.2.a/1944.229.2.a_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/1944.229.2.a/1944.229.2.a_print.jpg",
+      "w": 900,
+      "h": 890,
+      "ratio": 1.011,
+      "palette": [
+        "#959798",
+        "#1c1c1b",
+        "#423e39",
+        "#bcbdbc",
+        "#6d6862"
+      ],
+      "plate": 3
+    },
+    {
+      "id": "cma-109541",
+      "title": "Wine Ewer with Incised Bamboo Shoot Design",
+      "artist": "佚名",
+      "year": "1100s",
+      "medium": "Ceramic",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/1928.179",
+      "image": "https://openaccess-cdn.clevelandart.org/1928.179/1928.179_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/1928.179/1928.179_print.jpg",
+      "w": 900,
+      "h": 784,
+      "ratio": 1.148,
+      "palette": [
+        "#a9a8a6",
+        "#72756f",
+        "#858d82",
+        "#4c4f49",
+        "#afb1aa"
+      ],
+      "plate": 4
+    },
+    {
+      "id": "met-461222",
+      "title": "Small vase",
+      "artist": "Chinese",
+      "year": "18th century",
+      "medium": "Vase",
+      "source": "The Metropolitan Museum of Art",
+      "sourceShort": "MET",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/461222",
+      "image": "https://images.metmuseum.org/CRDImages/rl/web-large/1692-1.jpg",
+      "fullImage": "https://images.metmuseum.org/CRDImages/rl/original/1692-1.jpg",
+      "w": 468,
+      "h": 624,
+      "ratio": 0.75,
+      "palette": [
+        "#75716d",
+        "#96908e",
+        "#642825",
+        "#847e7d",
+        "#7f7674"
+      ],
+      "plate": 5
+    },
+    {
+      "id": "met-460900",
+      "title": "Amphora vase",
+      "artist": "Chinese",
+      "year": "1662–1722",
+      "medium": "Vase",
+      "source": "The Metropolitan Museum of Art",
+      "sourceShort": "MET",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/460900",
+      "image": "https://images.metmuseum.org/CRDImages/rl/web-large/1683_18.jpg",
+      "fullImage": "https://images.metmuseum.org/CRDImages/rl/original/1683_18.jpg",
+      "w": 468,
+      "h": 624,
+      "ratio": 0.75,
+      "palette": [
+        "#988f91",
+        "#816d6b",
+        "#5b332f",
+        "#858080",
+        "#978d8e"
+      ],
+      "plate": 6
+    },
+    {
+      "id": "cma-123694",
+      "title": "Vase",
+      "artist": "Meissen Porcelain Factory",
+      "year": "1749",
+      "medium": "Ceramic",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/1944.229.1.a",
+      "image": "https://openaccess-cdn.clevelandart.org/1944.229.1.a/1944.229.1.a_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/1944.229.1.a/1944.229.1.a_print.jpg",
+      "w": 889,
+      "h": 900,
+      "ratio": 0.988,
+      "palette": [
+        "#969799",
+        "#acacac",
+        "#504840",
+        "#242423",
+        "#73716c"
+      ],
+      "plate": 7
+    },
+    {
+      "id": "met-460677",
+      "title": "Small vase",
+      "artist": "Chinese",
+      "year": "ca. late 18th century",
+      "medium": "Vase",
+      "source": "The Metropolitan Museum of Art",
+      "sourceShort": "MET",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/460677",
+      "image": "https://images.metmuseum.org/CRDImages/rl/web-large/1736-1.jpg",
+      "fullImage": "https://images.metmuseum.org/CRDImages/rl/original/1736-1.jpg",
+      "w": 468,
+      "h": 624,
+      "ratio": 0.75,
+      "palette": [
+        "#585353",
+        "#d6d2cc",
+        "#757070",
+        "#a7a49d",
+        "#54504e"
+      ],
+      "plate": 8
+    },
+    {
+      "id": "cma-157229",
+      "title": "Vase des Binelles",
+      "artist": "Sèvres Porcelain Factory",
+      "year": "1903",
+      "medium": "Ceramic",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/1994.107",
+      "image": "https://openaccess-cdn.clevelandart.org/1994.107/1994.107_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/1994.107/1994.107_print.jpg",
+      "w": 572,
+      "h": 893,
+      "ratio": 0.641,
+      "palette": [
+        "#191919",
+        "#848781",
+        "#616562",
+        "#393a3a",
+        "#9b9e9b"
+      ],
+      "plate": 9
+    },
+    {
+      "id": "cma-154403",
+      "title": "Vase with Bird and Flower Design",
+      "artist": "佚名",
+      "year": "late 1800s–early 1900s",
+      "medium": "Ceramic",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/1989.117",
+      "image": "https://openaccess-cdn.clevelandart.org/1989.117/1989.117_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/1989.117/1989.117_print.jpg",
+      "w": 730,
+      "h": 900,
+      "ratio": 0.811,
+      "palette": [
+        "#a8aaa8",
+        "#3b3b3b",
+        "#939696",
+        "#66696a",
+        "#9e9e9c"
+      ],
+      "plate": 10
+    }
+  ]
+}
