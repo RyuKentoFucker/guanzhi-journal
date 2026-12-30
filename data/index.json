@@ -1,9 +1,31 @@
 {
   "name": "观止",
   "tagline": "每日审美期刊",
-  "updatedAt": "2026-12-29T11:02:20.053380+09:00",
-  "total": 14,
+  "updatedAt": "2026-12-30T09:57:14.341312+09:00",
+  "total": 15,
   "issues": [
+    {
+      "number": 15,
+      "code": "No.015",
+      "date": "2026-12-30",
+      "title": "海岸与地平线",
+      "subtitle": "低对比度里的平远与宁静",
+      "kicker": "风景构图 · 留白",
+      "count": 12,
+      "palette": [
+        "#faf8f3",
+        "#b2ada7",
+        "#78726d",
+        "#e2d8d1",
+        "#909387"
+      ],
+      "museums": [
+        "CMA",
+        "V&A"
+      ],
+      "cover": "https://openaccess-cdn.clevelandart.org/1934.340/1934.340_web.jpg",
+      "coverRatio": 0.767
+    },
     {
       "number": 14,
       "code": "No.014",

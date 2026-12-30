@@ -1,0 +1,336 @@
+{
+  "number": 15,
+  "code": "No.015",
+  "date": "2026-12-30",
+  "title": "海岸与地平线",
+  "subtitle": "低对比度里的平远与宁静",
+  "kicker": "风景构图 · 留白",
+  "essay": "把地平线压低，或精准地横切中央，海与天便只剩下灰度的微妙推移。这类构图最适合在睡前让眼睛放松下来。",
+  "prompt": "用「中心轴」参考线检查每张作品的水天线高度——靠近 1/2、1/3 还是 1/4？",
+  "palette": [
+    "#faf8f3",
+    "#b2ada7",
+    "#78726d",
+    "#e2d8d1",
+    "#909387"
+  ],
+  "museums": [
+    "CMA",
+    "V&A"
+  ],
+  "count": 12,
+  "cover": "https://openaccess-cdn.clevelandart.org/1934.340/1934.340_web.jpg",
+  "coverRatio": 0.767,
+  "coverTitle": "The Sea Monster",
+  "spreads": [
+    {
+      "type": "solo-mat",
+      "count": 1
+    },
+    {
+      "type": "diptych-asym",
+      "count": 2,
+      "flip": false
+    },
+    {
+      "type": "bleed-wide",
+      "count": 1
+    },
+    {
+      "type": "triptych",
+      "count": 3
+    },
+    {
+      "type": "offset-quiet",
+      "count": 1,
+      "flip": true
+    },
+    {
+      "type": "diptych-asym",
+      "count": 2,
+      "flip": true
+    },
+    {
+      "type": "diptych-even",
+      "count": 2
+    }
+  ],
+  "works": [
+    {
+      "id": "cma-114740",
+      "title": "The Sea Monster",
+      "artist": "Albrecht Dürer",
+      "year": "c. 1501",
+      "medium": "Print",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/1934.340",
+      "image": "https://openaccess-cdn.clevelandart.org/1934.340/1934.340_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/1934.340/1934.340_print.jpg",
+      "w": 685,
+      "h": 893,
+      "ratio": 0.767,
+      "palette": [
+        "#faf8f3",
+        "#b2ada7",
+        "#d0ccc5",
+        "#8a8681",
+        "#64615d"
+      ],
+      "plate": 1
+    },
+    {
+      "id": "cma-681922",
+      "title": "Seashore with a High Sea",
+      "artist": "Magdalena van de Passe",
+      "year": "1620",
+      "medium": "Print",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/2024.151",
+      "image": "https://openaccess-cdn.clevelandart.org/2024.151/2024.151_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/2024.151/2024.151_print.jpg",
+      "w": 900,
+      "h": 737,
+      "ratio": 1.221,
+      "palette": [
+        "#bfbbb5",
+        "#78726d",
+        "#9c958e",
+        "#5e5955",
+        "#aaa39b"
+      ],
+      "plate": 2
+    },
+    {
+      "id": "cma-168901",
+      "title": "Morning Haze in Chichester Harbor",
+      "artist": "Frank Short",
+      "year": "1922",
+      "medium": "Print",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/2010.581",
+      "image": "https://openaccess-cdn.clevelandart.org/2010.581/2010.581_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/2010.581/2010.581_print.jpg",
+      "w": 1260,
+      "h": 893,
+      "ratio": 1.411,
+      "palette": [
+        "#e7dfd8",
+        "#e2d8d1",
+        "#e5dcd5",
+        "#e3dbd2",
+        "#ede6e2"
+      ],
+      "plate": 3
+    },
+    {
+      "id": "cma-97315",
+      "title": "Abalone Divers off the Coast of Ise, from an Untitled Landscape Series",
+      "artist": "Utagawa Kunisada",
+      "year": "early 1830s",
+      "medium": "Print",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/1916.944",
+      "image": "https://openaccess-cdn.clevelandart.org/1916.944/1916.944_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/1916.944/1916.944_print.jpg",
+      "w": 900,
+      "h": 610,
+      "ratio": 1.475,
+      "palette": [
+        "#baa78e",
+        "#909387",
+        "#69675c",
+        "#4b4a42",
+        "#8d8b7e"
+      ],
+      "plate": 4
+    },
+    {
+      "id": "va-O1301615",
+      "title": "Canale della Giudecca I, Venezia",
+      "artist": "Sze Tsung Leong",
+      "year": "2007",
+      "medium": "Photograph",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O1301615/",
+      "image": "https://framemark.vam.ac.uk/collections/2015HK6702/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2015HK6702/full/!1600,1600/0/default.jpg",
+      "w": 960,
+      "h": 524,
+      "ratio": 1.832,
+      "palette": [
+        "#e8eae4",
+        "#afa9a0",
+        "#f9faf8",
+        "#f7f8f5",
+        "#edefea"
+      ],
+      "plate": 5
+    },
+    {
+      "id": "va-O1301618",
+      "title": "Greenwich, London",
+      "artist": "Sze Tsung Leong",
+      "year": "2007",
+      "medium": "Photograph",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O1301618/",
+      "image": "https://framemark.vam.ac.uk/collections/2015HK6866/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2015HK6866/full/!1600,1600/0/default.jpg",
+      "w": 960,
+      "h": 524,
+      "ratio": 1.832,
+      "palette": [
+        "#3a3225",
+        "#f8f7f2",
+        "#a9a392",
+        "#f9f9f6",
+        "#f9f8f3"
+      ],
+      "plate": 6
+    },
+    {
+      "id": "cma-86104",
+      "title": "Coastal Landscape",
+      "artist": "Iwasa Matabei",
+      "year": "1573–1615",
+      "medium": "Painting",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/2015.507",
+      "image": "https://openaccess-cdn.clevelandart.org/2015.507/2015.507_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/2015.507/2015.507_print.jpg",
+      "w": 900,
+      "h": 618,
+      "ratio": 1.456,
+      "palette": [
+        "#998b7c",
+        "#75695e",
+        "#968879",
+        "#918374",
+        "#938677"
+      ],
+      "plate": 7
+    },
+    {
+      "id": "cma-106829",
+      "title": "The River IJ and Seascapes",
+      "artist": "Ludolf Backhuysen",
+      "year": "1701",
+      "medium": "Portfolio",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/1924.848",
+      "image": "https://openaccess-cdn.clevelandart.org/1924.848/1924.848_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/1924.848/1924.848_print.jpg",
+      "w": 1263,
+      "h": 876,
+      "ratio": 1.442,
+      "palette": [
+        "#d6d0be",
+        "#bbb6a4",
+        "#d9d3c1",
+        "#d1cbb9",
+        "#d5cebc"
+      ],
+      "plate": 8
+    },
+    {
+      "id": "va-O46343",
+      "title": "Horizon",
+      "artist": "McCulloch, Peter",
+      "year": "1974",
+      "medium": "Furnishing fabric",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O46343/",
+      "image": "https://framemark.vam.ac.uk/collections/2018LE8015/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2018LE8015/full/!1600,1600/0/default.jpg",
+      "w": 595,
+      "h": 960,
+      "ratio": 0.62,
+      "palette": [
+        "#e14904",
+        "#d1c9bf",
+        "#b8b0a3",
+        "#36190c",
+        "#e2dbd0"
+      ],
+      "plate": 9
+    },
+    {
+      "id": "cma-109009",
+      "title": "The Creation",
+      "artist": "Kálmán Kubinyi",
+      "year": "before 1927",
+      "medium": "Print",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/1927.180",
+      "image": "https://openaccess-cdn.clevelandart.org/1927.180/1927.180_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/1927.180/1927.180_print.jpg",
+      "w": 604,
+      "h": 893,
+      "ratio": 0.676,
+      "palette": [
+        "#eadfd0",
+        "#51453c",
+        "#605c56",
+        "#af917b",
+        "#898178"
+      ],
+      "plate": 10
+    },
+    {
+      "id": "cma-79575",
+      "title": "Coastal Landscape in the Haboku Style",
+      "artist": "Keison",
+      "year": "late 1400s–early 1500s",
+      "medium": "Painting",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/2015.466",
+      "image": "https://openaccess-cdn.clevelandart.org/2015.466/2015.466_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/2015.466/2015.466_print.jpg",
+      "w": 701,
+      "h": 900,
+      "ratio": 0.779,
+      "palette": [
+        "#a59584",
+        "#8b7d70",
+        "#736960",
+        "#9c8b7a",
+        "#958677"
+      ],
+      "plate": 11
+    },
+    {
+      "id": "va-O1560981",
+      "title": "Seascape",
+      "artist": "Knowles, Hugh C.",
+      "year": "ca. 1910",
+      "medium": "Photograph",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O1560981/",
+      "image": "https://framemark.vam.ac.uk/collections/2021MX0877/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2021MX0877/full/!1600,1600/0/default.jpg",
+      "w": 741,
+      "h": 960,
+      "ratio": 0.772,
+      "palette": [
+        "#6a7882",
+        "#1a1e1b",
+        "#525961",
+        "#aeb7ba",
+        "#3b3f41"
+      ],
+      "plate": 12
+    }
+  ]
+}
