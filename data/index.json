@@ -1,9 +1,31 @@
 {
   "name": "观止",
   "tagline": "每日审美期刊",
-  "updatedAt": "2026-12-30T09:57:14.341312+09:00",
-  "total": 15,
+  "updatedAt": "2026-12-31T09:55:23.110671+09:00",
+  "total": 16,
   "issues": [
+    {
+      "number": 16,
+      "code": "No.016",
+      "date": "2026-12-31",
+      "title": "建筑手绘与立面",
+      "subtitle": "平行投影与图纸里的诗意",
+      "kicker": "建筑绘图 · 比例",
+      "count": 11,
+      "palette": [
+        "#ded2c3",
+        "#9ea0a7",
+        "#716d65",
+        "#7b543a",
+        "#c9b191"
+      ],
+      "museums": [
+        "CMA",
+        "V&A"
+      ],
+      "cover": "https://openaccess-cdn.clevelandart.org/2001.97.b/2001.97.b_web.jpg",
+      "coverRatio": 0.638
+    },
     {
       "number": 15,
       "code": "No.015",

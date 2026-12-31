@@ -1,0 +1,313 @@
+{
+  "number": 16,
+  "code": "No.016",
+  "date": "2026-12-31",
+  "title": "建筑手绘与立面",
+  "subtitle": "平行投影与图纸里的诗意",
+  "kicker": "建筑绘图 · 比例",
+  "essay": "建筑师画立面与剖面时，世界变成安静的平行线条、淡淡水彩阴影与精确比例尺，兼具理性的冷与手工的暖。",
+  "prompt": "观察立面窗户的开洞节奏：实墙与虚窗的比例怎样带来稳定感。",
+  "palette": [
+    "#ded2c3",
+    "#9ea0a7",
+    "#716d65",
+    "#7b543a",
+    "#c9b191"
+  ],
+  "museums": [
+    "CMA",
+    "V&A"
+  ],
+  "count": 11,
+  "cover": "https://openaccess-cdn.clevelandart.org/2001.97.b/2001.97.b_web.jpg",
+  "coverRatio": 0.638,
+  "coverTitle": "A Draped Female Figure (possibly an Amazon) and Architectural Studies (verso)",
+  "spreads": [
+    {
+      "type": "solo-mat",
+      "count": 1
+    },
+    {
+      "type": "diptych-asym",
+      "count": 2,
+      "flip": false
+    },
+    {
+      "type": "bleed-wide",
+      "count": 1
+    },
+    {
+      "type": "triptych",
+      "count": 3
+    },
+    {
+      "type": "diptych-asym",
+      "count": 2,
+      "flip": true
+    },
+    {
+      "type": "offset-quiet",
+      "count": 1,
+      "flip": false
+    },
+    {
+      "type": "solo-mat",
+      "count": 1
+    }
+  ],
+  "works": [
+    {
+      "id": "cma-162177",
+      "title": "A Draped Female Figure (possibly an Amazon) and Architectural Studies (verso)",
+      "artist": "Correggio",
+      "year": "c. 1525",
+      "medium": "Drawing",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/2001.97.b",
+      "image": "https://openaccess-cdn.clevelandart.org/2001.97.b/2001.97.b_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/2001.97.b/2001.97.b_print.jpg",
+      "w": 570,
+      "h": 893,
+      "ratio": 0.638,
+      "palette": [
+        "#ded2c3",
+        "#dbbca2",
+        "#dfcebb",
+        "#dfc6af",
+        "#dacdbe"
+      ],
+      "plate": 1
+    },
+    {
+      "id": "va-O1385191",
+      "title": "Architectural Drawing",
+      "artist": "Legorreta, Ricardo",
+      "year": "circa 2004",
+      "medium": "Design",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O1385191/",
+      "image": "https://framemark.vam.ac.uk/collections/2017KB2847/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2017KB2847/full/!1600,1600/0/default.jpg",
+      "w": 960,
+      "h": 750,
+      "ratio": 1.28,
+      "palette": [
+        "#dbdee7",
+        "#9ea0a7",
+        "#dde0e8",
+        "#dfe2eb",
+        "#dee1ea"
+      ],
+      "plate": 2
+    },
+    {
+      "id": "cma-453030",
+      "title": "View across the Moat towards the Thomasschule and the Thomaskirche in Leipzig",
+      "artist": "Julius Schnorr von Carolsfeld",
+      "year": "1817",
+      "medium": "Drawing",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/2022.1",
+      "image": "https://openaccess-cdn.clevelandart.org/2022.1/2022.1_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/2022.1/2022.1_print.jpg",
+      "w": 900,
+      "h": 609,
+      "ratio": 1.478,
+      "palette": [
+        "#cbc4b4",
+        "#999287",
+        "#c6bdac",
+        "#cac2b1",
+        "#b9b2a2"
+      ],
+      "plate": 3
+    },
+    {
+      "id": "cma-111702",
+      "title": "Capriccio: A Palace with a Courtyard by the Lagoon",
+      "artist": "Antonio Canaletto",
+      "year": "c. 1750–55",
+      "medium": "Drawing",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/1930.23",
+      "image": "https://openaccess-cdn.clevelandart.org/1930.23/1930.23_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/1930.23/1930.23_print.jpg",
+      "w": 1263,
+      "h": 812,
+      "ratio": 1.555,
+      "palette": [
+        "#a09b8f",
+        "#716d65",
+        "#868278",
+        "#524f48",
+        "#bfbaae"
+      ],
+      "plate": 4
+    },
+    {
+      "id": "cma-121189",
+      "title": "The Biglin Brothers Turning the Stake",
+      "artist": "Thomas Eakins",
+      "year": "1873",
+      "medium": "Drawing",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/1942.1066",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.1066/1942.1066_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/1942.1066/1942.1066_print.jpg",
+      "w": 1085,
+      "h": 893,
+      "ratio": 1.215,
+      "palette": [
+        "#ecddc9",
+        "#d5c4ac",
+        "#e7dbc9",
+        "#ebdbc5",
+        "#e2d1b8"
+      ],
+      "plate": 5
+    },
+    {
+      "id": "cma-132227",
+      "title": "Architectural Conference",
+      "artist": "佚名",
+      "year": "c. 1622",
+      "medium": "Drawing",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/1954.713",
+      "image": "https://openaccess-cdn.clevelandart.org/1954.713/1954.713_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/1954.713/1954.713_print.jpg",
+      "w": 702,
+      "h": 893,
+      "ratio": 0.786,
+      "palette": [
+        "#7b543a",
+        "#c9b191",
+        "#a37f5c",
+        "#b69674",
+        "#e0d4bd"
+      ],
+      "plate": 6
+    },
+    {
+      "id": "va-O190974",
+      "title": "Elevations of the interior walls of the Hall, Combe Bank.",
+      "artist": "Morris, Roger",
+      "year": "ca.1725-1730",
+      "medium": "Drawing",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O190974/",
+      "image": "https://framemark.vam.ac.uk/collections/2014HD0346/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2014HD0346/full/!1600,1600/0/default.jpg",
+      "w": 816,
+      "h": 960,
+      "ratio": 0.85,
+      "palette": [
+        "#e4ddc0",
+        "#ccc5a5",
+        "#e4dbc0",
+        "#e0dbbd",
+        "#d9d2b2"
+      ],
+      "plate": 7
+    },
+    {
+      "id": "va-O617603",
+      "title": "Internal elevations of the vestibule and of the atrium of Palazzo Trevisan in Murano, Veni",
+      "artist": "Palladio, Andrea",
+      "year": "mid 18th century",
+      "medium": "drawing",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O617603/",
+      "image": "https://framemark.vam.ac.uk/collections/2014HC1702/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2014HC1702/full/!1600,1600/0/default.jpg",
+      "w": 728,
+      "h": 960,
+      "ratio": 0.758,
+      "palette": [
+        "#efebdc",
+        "#d1cbb5",
+        "#f5f2e1",
+        "#f2eedf",
+        "#f4f0e0"
+      ],
+      "plate": 8
+    },
+    {
+      "id": "va-O617638",
+      "title": "Elevation of Palazzo Corner della Ca’ Granda, Venice",
+      "artist": "Unknown, circle of Antonio Visentini (1688-1782)",
+      "year": "mid 18th century",
+      "medium": "drawing",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O617638/",
+      "image": "https://framemark.vam.ac.uk/collections/2014HC4152/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2014HC4152/full/!1600,1600/0/default.jpg",
+      "w": 720,
+      "h": 960,
+      "ratio": 0.75,
+      "palette": [
+        "#f0eadc",
+        "#cfc7aa",
+        "#bdb391",
+        "#a4986f",
+        "#ece7d9"
+      ],
+      "plate": 9
+    },
+    {
+      "id": "va-O867843",
+      "title": "Measured elevation of the west side of Grosvenor House",
+      "artist": "Carrodus, Samuel",
+      "year": "ca. 1884-1885",
+      "medium": "Drawing",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O867843/",
+      "image": "https://framemark.vam.ac.uk/collections/2011FA5141/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2011FA5141/full/!1600,1600/0/default.jpg",
+      "w": 720,
+      "h": 960,
+      "ratio": 0.75,
+      "palette": [
+        "#dbd1b9",
+        "#8d8572",
+        "#b8af99",
+        "#746c5c",
+        "#9d947e"
+      ],
+      "plate": 10
+    },
+    {
+      "id": "cma-119725",
+      "title": "Interior of a Cathedral",
+      "artist": "Samuel Prout",
+      "year": "c. 1820s",
+      "medium": "Drawing",
+      "source": "Cleveland Museum of Art",
+      "sourceShort": "CMA",
+      "sourceUrl": "https://clevelandart.org/art/1940.560",
+      "image": "https://openaccess-cdn.clevelandart.org/1940.560/1940.560_web.jpg",
+      "fullImage": "https://openaccess-cdn.clevelandart.org/1940.560/1940.560_print.jpg",
+      "w": 621,
+      "h": 893,
+      "ratio": 0.695,
+      "palette": [
+        "#8f774e",
+        "#574d37",
+        "#c2a97e",
+        "#4d4634",
+        "#6c5c3f"
+      ],
+      "plate": 11
+    }
+  ]
+}
