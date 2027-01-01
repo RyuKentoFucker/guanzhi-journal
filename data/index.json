@@ -1,9 +1,32 @@
 {
   "name": "观止",
   "tagline": "每日审美期刊",
-  "updatedAt": "2026-12-31T09:55:23.110671+09:00",
-  "total": 16,
+  "updatedAt": "2027-01-01T10:00:39.814357+09:00",
+  "total": 17,
   "issues": [
+    {
+      "number": 17,
+      "code": "No.017",
+      "date": "2027-01-01",
+      "title": "金色屏风与微光",
+      "subtitle": "暗室中反射烛光的金属平面",
+      "kicker": "东亚工艺 · 材质",
+      "count": 10,
+      "palette": [
+        "#acaca8",
+        "#131311",
+        "#756855",
+        "#a89477",
+        "#4f4438"
+      ],
+      "museums": [
+        "CMA",
+        "MET",
+        "V&A"
+      ],
+      "cover": "https://openaccess-cdn.clevelandart.org/1918.454/1918.454_web.jpg",
+      "coverRatio": 0.646
+    },
     {
       "number": 16,
       "code": "No.016",
