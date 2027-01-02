@@ -1,9 +1,31 @@
 {
   "name": "观止",
   "tagline": "每日审美期刊",
-  "updatedAt": "2027-01-01T10:00:39.814357+09:00",
-  "total": 17,
+  "updatedAt": "2027-01-02T09:56:19.545879+09:00",
+  "total": 18,
   "issues": [
+    {
+      "number": 18,
+      "code": "No.018",
+      "date": "2027-01-02",
+      "title": "红黑对撞",
+      "subtitle": "两种原墨如何撑起整张版面",
+      "kicker": "色彩实验 · 招贴",
+      "count": 11,
+      "palette": [
+        "#f0e9d5",
+        "#8c3848",
+        "#65615e",
+        "#968580",
+        "#c25054"
+      ],
+      "museums": [
+        "MET",
+        "V&A"
+      ],
+      "cover": "https://framemark.vam.ac.uk/collections/2014GY0972/full/!960,960/0/default.jpg",
+      "coverRatio": 0.621
+    },
     {
       "number": 17,
       "code": "No.017",

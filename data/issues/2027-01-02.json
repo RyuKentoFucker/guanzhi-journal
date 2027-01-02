@@ -1,0 +1,313 @@
+{
+  "number": 18,
+  "code": "No.018",
+  "date": "2027-01-02",
+  "title": "红黑对撞",
+  "subtitle": "两种原墨如何撑起整张版面",
+  "kicker": "色彩实验 · 招贴",
+  "essay": "只用红、黑与纸白三种颜色，迫使设计师放弃一切侥幸。每一个红色块的位置，都必须承担起引爆视线的责任。",
+  "prompt": "留意红色在整张画面里的占比——越少，往往越有力。",
+  "palette": [
+    "#f0e9d5",
+    "#8c3848",
+    "#65615e",
+    "#968580",
+    "#c25054"
+  ],
+  "museums": [
+    "MET",
+    "V&A"
+  ],
+  "count": 11,
+  "cover": "https://framemark.vam.ac.uk/collections/2014GY0972/full/!960,960/0/default.jpg",
+  "coverRatio": 0.621,
+  "coverTitle": "Poster advertising Anglo-Russian Circus Variety, Empress Theatre of Varieties, Brixton, 16",
+  "spreads": [
+    {
+      "type": "solo-mat",
+      "count": 1
+    },
+    {
+      "type": "diptych-asym",
+      "count": 2,
+      "flip": false
+    },
+    {
+      "type": "bleed-wide",
+      "count": 1
+    },
+    {
+      "type": "triptych",
+      "count": 3
+    },
+    {
+      "type": "diptych-asym",
+      "count": 2,
+      "flip": true
+    },
+    {
+      "type": "offset-quiet",
+      "count": 1,
+      "flip": false
+    },
+    {
+      "type": "solo-mat",
+      "count": 1
+    }
+  ],
+  "works": [
+    {
+      "id": "va-O1162598",
+      "title": "Poster advertising Anglo-Russian Circus Variety, Empress Theatre of Varieties, Brixton, 16",
+      "artist": "Unknown",
+      "year": "1942",
+      "medium": "Poster",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O1162598/",
+      "image": "https://framemark.vam.ac.uk/collections/2014GY0972/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2014GY0972/full/!1600,1600/0/default.jpg",
+      "w": 596,
+      "h": 960,
+      "ratio": 0.621,
+      "palette": [
+        "#f0e9d5",
+        "#8c3848",
+        "#d7d2c8",
+        "#b1a09f",
+        "#8d5a67"
+      ],
+      "plate": 1
+    },
+    {
+      "id": "va-O1315206",
+      "title": "Meyerhold Exhibition Poster",
+      "artist": "Unknown",
+      "year": "20th century",
+      "medium": "Poster",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O1315206/",
+      "image": "https://framemark.vam.ac.uk/collections/2015HV0636/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2015HV0636/full/!1600,1600/0/default.jpg",
+      "w": 674,
+      "h": 960,
+      "ratio": 0.702,
+      "palette": [
+        "#e4e0d9",
+        "#65615e",
+        "#b5b1aa",
+        "#908d88",
+        "#161615"
+      ],
+      "plate": 2
+    },
+    {
+      "id": "va-O1811779",
+      "title": "In the Red",
+      "artist": "Unknown",
+      "year": "1977",
+      "medium": "Poster",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O1811779/",
+      "image": "https://framemark.vam.ac.uk/collections/2025PL3475/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2025PL3475/full/!1600,1600/0/default.jpg",
+      "w": 626,
+      "h": 960,
+      "ratio": 0.652,
+      "palette": [
+        "#ede8e0",
+        "#968580",
+        "#000000",
+        "#b7524d",
+        "#cabab2"
+      ],
+      "plate": 3
+    },
+    {
+      "id": "va-O117425",
+      "title": "Eritrea, the struggle for liberation",
+      "artist": "The Poster Collective",
+      "year": "ca. 1977",
+      "medium": "Poster",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O117425/",
+      "image": "https://framemark.vam.ac.uk/collections/2012FE8201/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2012FE8201/full/!1600,1600/0/default.jpg",
+      "w": 614,
+      "h": 960,
+      "ratio": 0.64,
+      "palette": [
+        "#c25054",
+        "#fcfbf5",
+        "#4c4544",
+        "#6c6664",
+        "#e7e4df"
+      ],
+      "plate": 4
+    },
+    {
+      "id": "va-O1314828",
+      "title": "Aida",
+      "artist": "Unknown",
+      "year": "1957",
+      "medium": "Poster",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O1314828/",
+      "image": "https://framemark.vam.ac.uk/collections/2015HV0602/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2015HV0602/full/!1600,1600/0/default.jpg",
+      "w": 705,
+      "h": 960,
+      "ratio": 0.734,
+      "palette": [
+        "#d4d1ca",
+        "#b6b1ac",
+        "#92676a",
+        "#cbc5ba",
+        "#cdc9be"
+      ],
+      "plate": 5
+    },
+    {
+      "id": "va-O1260437",
+      "title": "The London Poster Project",
+      "artist": "London Design Festival",
+      "year": "2009",
+      "medium": "Poster",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O1260437/",
+      "image": "https://framemark.vam.ac.uk/collections/2013GU3409/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2013GU3409/full/!1600,1600/0/default.jpg",
+      "w": 684,
+      "h": 960,
+      "ratio": 0.713,
+      "palette": [
+        "#efeeec",
+        "#a3a3a1",
+        "#eae8e8",
+        "#eeedeb",
+        "#ecebeb"
+      ],
+      "plate": 6
+    },
+    {
+      "id": "va-O178322",
+      "title": "Poster for 'The Inspector', 1927",
+      "artist": "Pavel Nikolaevich Filanov",
+      "year": "1927",
+      "medium": "Poster",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O178322/",
+      "image": "https://framemark.vam.ac.uk/collections/2018KU7128/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2018KU7128/full/!1600,1600/0/default.jpg",
+      "w": 713,
+      "h": 960,
+      "ratio": 0.743,
+      "palette": [
+        "#d7d3be",
+        "#0d0b0b",
+        "#7f3932",
+        "#776052",
+        "#a89e89"
+      ],
+      "plate": 7
+    },
+    {
+      "id": "va-O1260442",
+      "title": "The London Poster Project",
+      "artist": "London Design Festival",
+      "year": "2009",
+      "medium": "Poster",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O1260442/",
+      "image": "https://framemark.vam.ac.uk/collections/2013GU3351/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2013GU3351/full/!1600,1600/0/default.jpg",
+      "w": 684,
+      "h": 960,
+      "ratio": 0.713,
+      "palette": [
+        "#3e3d3b",
+        "#8d8c8a",
+        "#403e3d",
+        "#373635",
+        "#3e3d3a"
+      ],
+      "plate": 8
+    },
+    {
+      "id": "met-558254",
+      "title": "Black-topped red ware jar",
+      "artist": "佚名",
+      "year": "ca. 3850–2960 BCE",
+      "medium": "Jar, Black-topped red ware",
+      "source": "The Metropolitan Museum of Art",
+      "sourceShort": "MET",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/558254",
+      "image": "https://images.metmuseum.org/CRDImages/eg/web-large/36.1.6_EGDP010447.jpg",
+      "fullImage": "https://images.metmuseum.org/CRDImages/eg/original/36.1.6_EGDP010447.jpg",
+      "w": 467,
+      "h": 625,
+      "ratio": 0.747,
+      "palette": [
+        "#cfcbc6",
+        "#61321d",
+        "#775343",
+        "#b7afa5",
+        "#dbd6d2"
+      ],
+      "plate": 9
+    },
+    {
+      "id": "va-O1164820",
+      "title": "Poster",
+      "artist": "Solosigns Ltd.",
+      "year": "11/07/1927-23/07/1927",
+      "medium": "Poster",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O1164820/",
+      "image": "https://framemark.vam.ac.uk/collections/2014GY5265/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2014GY5265/full/!1600,1600/0/default.jpg",
+      "w": 635,
+      "h": 960,
+      "ratio": 0.661,
+      "palette": [
+        "#d8bf8a",
+        "#c3a67c",
+        "#9d8368",
+        "#533f3c",
+        "#d6ba85"
+      ],
+      "plate": 10
+    },
+    {
+      "id": "va-O1239970",
+      "title": "The London Poster Project",
+      "artist": "London Design Festival",
+      "year": "2009",
+      "medium": "Poster",
+      "source": "Victoria & Albert Museum",
+      "sourceShort": "V&A",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O1239970/",
+      "image": "https://framemark.vam.ac.uk/collections/2011EY2675/full/!960,960/0/default.jpg",
+      "fullImage": "https://framemark.vam.ac.uk/collections/2011EY2675/full/!1600,1600/0/default.jpg",
+      "w": 685,
+      "h": 960,
+      "ratio": 0.714,
+      "palette": [
+        "#c53427",
+        "#f5eae8",
+        "#4b2623",
+        "#968784",
+        "#74433d"
+      ],
+      "plate": 11
+    }
+  ]
+}
